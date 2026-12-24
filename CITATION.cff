@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below and cite the original datasets in DATA_SOURCES.csv."
+type: software
+title: "Can a model predict how much maize nitrogen will add on a farm it has never seen?"
+version: "2.0.0"
+authors:
+  - family-names: Bawa
+    given-names: Suhuyine
+license: MIT
+repository-code: "https://github.com/mrbawa3005/maize-nitrogen-generalization"
+keywords:
+  - maize
+  - nitrogen response
+  - sub-Saharan Africa
+  - random forest
+  - spatial cross-validation
+  - generalisation
+abstract: >-
+  Matched nitrogen comparisons from open maize trials in 13 African countries, used to test whether a
+  random forest predicts yield response to nitrogen better than a simple curve. The forest had 19% lower
+  error on shuffled data and no advantage on new areas, countries or trial programmes.

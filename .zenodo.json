@@ -1,0 +1,180 @@
+{
+  "title": "Can a model predict how much maize nitrogen will add on a farm it has never seen?",
+  "upload_type": "software",
+  "description": "<p>Code, matched data and report. 5,954 matched nitrogen comparisons from open maize trials in 13 African countries were used to test whether a random forest predicts the yield gain from nitrogen better than a simple curve based on nitrogen rate.</p><p>On shuffled data the forest had 19% lower mean absolute error. On new areas, new countries and new trial programmes it was no better than the curve. In Nigeria, held back and tested once, the two differed by 3 kg/ha (95% range -28 to +51).</p><p>Rainfall was not used and soil data were sparse, so the result applies to these inputs and not to machine learning in general. Not peer reviewed.</p><p>The shared table holds 5,468 comparisons. It leaves out Nigeria and two non-commercial datasets.</p>",
+  "creators": [
+    {
+      "name": "Bawa, Suhuyine"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "maize",
+    "nitrogen response",
+    "fertilizer",
+    "sub-Saharan Africa",
+    "random forest",
+    "spatial cross-validation",
+    "generalization",
+    "agronomy"
+  ],
+  "notes": "Code: MIT. Report, figures and tables: CC BY 4.0. MATCHED_COMPARISONS.csv is derived from datasets published under CC0 or CC BY. Citations and licences are in DATA_SOURCES.csv.",
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/UNLRGC",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.25502/be9y-xh75/d",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5061/dryad.fg15tg2",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.7910/DVN/RKUMXB",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.7910/DVN/GXUNAZ",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.7910/DVN/C6DIIC",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.18167/DVN1/DLTQWR",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.7910/DVN/OTFXKE",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.25502/20180814/0923/HJ",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.18167/DVN1/IJOA5J",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.7910/DVN/4DDPFG",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.25502/20180814/1554/HJ",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.25502/20180814/1446/HJ",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5061/dryad.j3tx95xhc",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.7910/DVN/TROYBD",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.7910/DVN/8AJQJJ",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5061/dryad.djh9w0w4m",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.7910/DVN/6YPPQO",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.25502/20180814/1135/HJ",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.25502/w6w2-6p25/d",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.18167/DVN1/GKONUQ",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.25502/20180814/1355/HJ",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.19929127",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.25502/20180814/1514/HJ",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.25502/20180814/1415/HJ",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://carob-data.org",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.1016/j.heliyon.2024.e37065",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1002/agj2.70206",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/j.atech.2026.101823",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/j.agsy.2020.102790",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1111/ecog.02881",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+ "opened": "2026-12-24, once",
+ "note": "Read from exam_nigeria_output.txt, the saved output of the single run. Not recomputed. Ranges use 4,000 resamples of 1-degree map squares.",
+ "comparisons": 435,
+ "places": 155,
+ "map_squares": 6,
+ "mean_gain_kg_ha": 2227,
+ "gain_per_kg_n": 19.3,
+ "training": "12 other countries, more than 50 km away: 5,519 comparisons, 407 places",
+ "models": {
+  "mean gain": {
+   "mae": 1507,
+   "mae_reduction": -192,
+   "square_low": -339,
+   "square_high": -93
+  },
+  "N curve (simple rule)": {
+   "mae": 1315,
+   "mae_reduction": 0,
+   "square_low": 0,
+   "square_high": 0
+  },
+  "forest: N,P,K,manure": {
+   "mae": 1209,
+   "mae_reduction": 106,
+   "square_low": -15,
+   "square_high": 299
+  },
+  "forest: + location": {
+   "mae": 1312,
+   "mae_reduction": 3,
+   "square_low": -28,
+   "square_high": 51
+  },
+  "boosting: + location": {
+   "mae": 1297,
+   "mae_reduction": 19,
+   "square_low": -9,
+   "square_high": 60
+  },
+  "nearest places": {
+   "mae": 1255,
+   "mae_reduction": 60,
+   "square_low": 33,
+   "square_high": 110
+  }
+ },
+ "training_without_shared_datasets": "also without the 3 datasets that contain Nigerian trials: 5,209 comparisons, 358 places",
+ "models_without_shared_datasets": {
+  "mean gain": {
+   "mae": 1504,
+   "mae_reduction": -220,
+   "square_low": -390,
+   "square_high": -106
+  },
+  "N curve (simple rule)": {
+   "mae": 1283,
+   "mae_reduction": 0,
+   "square_low": 0,
+   "square_high": 0
+  },
+  "forest: N,P,K,manure": {
+   "mae": 1200,
+   "mae_reduction": 83,
+   "square_low": -10,
+   "square_high": 239
+  },
+  "forest: + location": {
+   "mae": 1270,
+   "mae_reduction": 13,
+   "square_low": -65,
+   "square_high": 106
+  },
+  "boosting: + location": {
+   "mae": 1252,
+   "mae_reduction": 31,
+   "square_low": 8,
+   "square_high": 60
+  },
+  "nearest places": {
+   "mae": 1238,
+   "mae_reduction": 45,
+   "square_low": 20,
+   "square_high": 92
+  }
+ }
+}

@@ -1,0 +1,21 @@
+Nigeria 435 comparisons 155 places; mean gain 2227 median N 120.0 share<=0 0.06 gain/kg N 19.3
+## MAIN learning from 5519 comparisons 407 places
+mean gain                  predicts  1123 error  1507 vs rule  -192 squares [-339,-93] closer than rule 27%
+N curve (simple rule)      predicts  1524 error  1315 vs rule    +0 squares [+0,+0] closer than rule 0%
+forest: N,P,K,manure       predicts  2162 error  1209 vs rule  +106 squares [-15,+299] closer than rule 54%
+forest: + location         predicts  1515 error  1312 vs rule    +3 squares [-28,+51] closer than rule 61%
+boosting: + location       predicts  1558 error  1297 vs rule   +19 squares [-9,+60] closer than rule 49%
+nearest places             predicts  1716 error  1255 vs rule   +60 squares [+33,+110] closer than rule 66%
+## no shared datasets learning from 5209 comparisons 358 places
+mean gain                  predicts  1129 error  1504 vs rule  -220 squares [-390,-106] closer than rule 28%
+N curve (simple rule)      predicts  1616 error  1283 vs rule    +0 squares [+0,+0] closer than rule 0%
+forest: N,P,K,manure       predicts  2129 error  1200 vs rule   +83 squares [-10,+239] closer than rule 54%
+forest: + location         predicts  1668 error  1270 vs rule   +13 squares [-65,+106] closer than rule 57%
+boosting: + location       predicts  1713 error  1252 vs rule   +31 squares [+8,+60] closer than rule 50%
+nearest places             predicts  1787 error  1238 vs rule   +45 squares [+20,+92] closer than rule 63%
+squares 6
+                                 n  places    gain
+dataset_id                                        
+doi_10.18167_DVN1_DLTQWR        42       2  1073.0
+doi_10.25502_20180814_1415_HJ   29      22  1735.0
+doi_10.7910_DVN_GXUNAZ         364     140  2270.0

@@ -1,0 +1,54 @@
+scheme,model,mae,r2,mae_reduction,square_low,square_high,dataset_low,dataset_high
+shuffled,mean gain,1053.254,-0.001,-36.954,-92.659,13.374,-106.801,47.278
+shuffled,N curve (simple rule),1016.3,0.056,0.0,0.0,0.0,0.0,0.0
+shuffled,"ridge: N,P,K,manure",994.145,0.082,22.155,-22.386,70.278,-26.021,87.137
+shuffled,"forest: N,P,K,manure",938.741,0.157,77.56,31.251,136.122,32.926,186.521
+shuffled,forest: + coordinates only,808.544,0.335,207.756,118.462,324.564,127.37,366.872
+shuffled,nearest places,874.498,0.251,141.802,47.101,266.623,60.001,278.908
+shuffled,forest: + location,824.671,0.306,191.629,95.307,316.692,113.998,354.263
+shuffled,boosting: + location,822.564,0.311,193.736,106.76,306.372,116.764,365.575
+shuffled,forest: + location + soil,814.169,0.314,202.131,109.502,322.626,125.097,371.384
+shuffled,ridge: + location + soil,942.466,0.157,73.834,13.332,143.742,19.114,180.57
+shuffled,forest: + own zero-N yield,775.716,0.391,240.584,149.191,356.691,158.886,395.694
+shuffled,"ridge: N,P,K + own zero-N yield",1002.317,0.103,13.983,-37.885,62.966,-39.03,79.369
+area,mean gain,1070.995,-0.03,-26.335,-87.546,30.694,-98.088,62.736
+area,N curve (simple rule),1044.66,0.014,0.0,0.0,0.0,0.0,0.0
+area,"ridge: N,P,K,manure",1067.244,-0.029,-22.584,-76.901,20.218,-105.444,15.796
+area,"forest: N,P,K,manure",1043.83,0.007,0.829,-46.586,51.993,-74.776,54.752
+area,forest: + coordinates only,1067.983,-0.043,-23.323,-141.486,94.172,-111.911,80.441
+area,nearest places,1162.835,-0.208,-118.175,-364.363,72.065,-284.703,20.0
+area,forest: + location,1063.999,-0.031,-19.339,-153.796,103.767,-124.929,96.547
+area,boosting: + location,1128.104,-0.181,-83.445,-329.41,98.169,-275.996,86.405
+area,forest: + location + soil,1084.34,-0.043,-39.68,-178.414,87.644,-189.749,98.608
+area,ridge: + location + soil,1080.936,-0.073,-36.276,-96.02,33.922,-139.299,51.359
+area,forest: + own zero-N yield,1068.159,-0.024,-23.499,-188.296,123.7,-147.872,92.711
+area,"ridge: N,P,K + own zero-N yield",1077.915,-0.014,-33.255,-97.883,24.989,-127.301,15.879
+country,mean gain,1059.137,-0.012,-40.188,-106.364,21.33,-122.481,58.112
+country,N curve (simple rule),1018.949,0.049,0.0,0.0,0.0,0.0,0.0
+country,"ridge: N,P,K,manure",1037.665,0.008,-18.716,-89.136,42.318,-101.507,49.425
+country,"forest: N,P,K,manure",1041.072,0.017,-22.123,-77.833,27.787,-92.187,51.1
+country,forest: + coordinates only,1033.177,0.057,-14.228,-83.938,56.569,-76.512,75.4
+country,nearest places,1146.883,-0.111,-127.933,-304.114,12.598,-241.36,-20.616
+country,forest: + location,1044.714,0.057,-25.765,-87.011,35.677,-71.625,53.783
+country,boosting: + location,1114.583,-0.021,-95.634,-190.62,-7.795,-197.739,40.924
+country,forest: + location + soil,1078.116,0.003,-59.167,-111.397,-7.755,-138.87,21.859
+country,ridge: + location + soil,1104.865,-0.113,-85.916,-171.93,6.165,-223.07,-19.032
+country,forest: + own zero-N yield,1074.794,0.039,-55.845,-167.639,48.197,-127.147,28.042
+country,"ridge: N,P,K + own zero-N yield",1053.943,0.023,-34.994,-111.505,22.177,-125.916,49.647
+programme,mean gain,1078.663,-0.033,-14.705,-94.439,61.686,-111.293,94.99
+programme,N curve (simple rule),1063.958,-0.0,0.0,0.0,0.0,0.0,0.0
+programme,"ridge: N,P,K,manure",1202.732,-0.175,-138.774,-251.385,-46.444,-319.833,54.163
+programme,"forest: N,P,K,manure",1104.502,-0.087,-40.544,-124.377,32.694,-170.78,59.548
+programme,forest: + coordinates only,1198.83,-0.215,-134.872,-269.859,-5.07,-254.815,24.682
+programme,nearest places,1316.671,-0.388,-252.713,-481.175,-56.838,-401.126,-24.386
+programme,forest: + location,1232.684,-0.254,-168.726,-315.021,-28.78,-285.345,1.334
+programme,boosting: + location,1470.252,-0.746,-406.293,-639.153,-183.755,-709.55,-81.784
+programme,forest: + location + soil,1219.201,-0.23,-155.243,-296.656,-12.847,-300.776,23.091
+programme,ridge: + location + soil,1731.065,-2.648,-667.106,-987.463,-449.756,-1996.543,-79.799
+programme,forest: + own zero-N yield,1215.794,-0.203,-151.836,-303.917,-13.046,-255.145,4.291
+programme,"ridge: N,P,K + own zero-N yield",1193.729,-0.148,-129.771,-235.194,-45.222,-284.66,43.31
+programme,tuned blend,1173.851,-0.15,-109.893,-179.2,-45.528,-216.15,36.939
+"programme, trimmed training",N curve (simple rule),1056.607,0.003,0.0,0.0,0.0,0.0,0.0
+"programme, trimmed training",forest: + location,1229.919,-0.237,-173.312,-309.675,-37.892,-261.59,-16.498
+"programme, no zero yields",N curve (simple rule),1063.862,-0.0,0.0,0.0,0.0,0.0,0.0
+"programme, no zero yields",forest: + location,1218.614,-0.233,-154.752,-292.016,-21.614,-271.923,8.206

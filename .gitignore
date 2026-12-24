@@ -1,0 +1,17 @@
+# Raw and intermediate data. Rebuild with code/build.py and code/evaluate.py.
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

@@ -1,0 +1,6 @@
+African maize plots with yield and N rate: 43,055 plots, 58 datasets
+with coordinates: 43,006 plots, 58 datasets
+with P rate recorded: 39,753 plots, 54 datasets
+yield 0 to 16 t/ha and N up to 300 kg/ha: 39,728 plots, 54 datasets
+copies removed: 20
+matched comparisons: 5,519 from 24 datasets, 12 countries, 407 places

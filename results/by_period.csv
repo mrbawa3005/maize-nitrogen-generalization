@@ -1,0 +1,13 @@
+scheme,period,comparisons,places,mae_reduction,square_low,square_high
+shuffled,1990 and later,1829,265,205.0,98.1,329.4
+shuffled,before 1990,2178,100,91.4,36.7,154.1
+shuffled,planting year missing,1512,159,242.2,3.4,528.5
+area,1990 and later,1829,265,-18.0,-154.8,110.5
+area,before 1990,2178,100,24.1,-41.7,92.5
+area,planting year missing,1512,159,-53.8,-319.8,202.9
+country,1990 and later,1829,265,-28.8,-104.2,38.2
+country,before 1990,2178,100,-85.5,-139.8,-37.3
+country,planting year missing,1512,159,23.7,-107.2,168.2
+programme,1990 and later,1829,265,-218.3,-384.3,-67.8
+programme,before 1990,2178,100,-239.2,-324.7,-132.7
+programme,planting year missing,1512,159,-29.3,-296.0,252.7

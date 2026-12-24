@@ -1,0 +1,18 @@
+{
+  "comparisons": 5519,
+  "places": 407,
+  "datasets": 24,
+  "countries": 12,
+  "mean_gain_by_place": 1122.9739068052586,
+  "mean_gain_by_row": 1191.7788766128522,
+  "gain_per_kg_n": 13.696243338705385,
+  "zero_yield_rows": 55,
+  "negative_gains": 779,
+  "planting_year_missing_share": 0.2739626743975358,
+  "first_planting_year": 1969.0,
+  "last_planting_year": 2023.0,
+  "repeatability": {
+    "places": 258,
+    "share": 0.4986463306014698
+  }
+}
