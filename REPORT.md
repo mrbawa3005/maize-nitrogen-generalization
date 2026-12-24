@@ -51,11 +51,11 @@ All values in kg/ha. The three datasets with Nigerian trials also hold trials fr
 
 ## Published work
 
-- Asamoah et al. (2024) report a model efficiency of 0.63 for nitrogen use efficiency in Ghana, with soil, climate and management data from 482 trials and 5 × 10-fold nested cross-validation. Heliyon 10(17), e37065. https://doi.org/10.1016/j.heliyon.2024.e37065
-- Asamoah et al. (2025) compare four models in Ghana with leave-one-out, leave-site-out and leave-zone-out tests, and describe how such models generalise as unresolved. Agronomy Journal 117(6), e70206. https://doi.org/10.1002/agj2.70206
-- Ennaji et al. (2026) report R² of about 0.96 on a random split and 0.17 on a temporal split for Moroccan cereals. Smart Agricultural Technology 13, 101823. https://doi.org/10.1016/j.atech.2026.101823
-- Rurinda et al. (2020) report an average of 18 kg of grain per kg of nitrogen in Nigerian omission trials. The Nigerian comparisons here average 19. Agricultural Systems 180, 102790. https://doi.org/10.1016/j.agsy.2020.102790
-- Roberts et al. (2017) explain why data with spatial or group structure need blocked tests. Ecography 40(8), 913-929. https://doi.org/10.1111/ecog.02881
+- Asamoah et al. (2024) report a model efficiency of 0.63 for nitrogen use efficiency in Ghana, with soil, climate and management data from 482 trials and 5 × 10-fold nested cross-validation. [Heliyon 10(17), e37065](https://doi.org/10.1016/j.heliyon.2024.e37065)
+- Asamoah et al. (2025) compare four models in Ghana with leave-one-out, leave-site-out and leave-zone-out tests, and describe how such models generalise as unresolved. [Agronomy Journal 117(6), e70206](https://doi.org/10.1002/agj2.70206)
+- Ennaji et al. (2026) report R² of about 0.96 on a random split and 0.17 on a temporal split for Moroccan cereals. [Smart Agricultural Technology 13, 101823](https://doi.org/10.1016/j.atech.2026.101823)
+- Rurinda et al. (2020) report an average of 18 kg of grain per kg of nitrogen in Nigerian omission trials. The Nigerian comparisons here average 19. [Agricultural Systems 180, 102790](https://doi.org/10.1016/j.agsy.2020.102790)
+- Roberts et al. (2017) explain why data with spatial or group structure need blocked tests. [Ecography 40(8), 913-929](https://doi.org/10.1111/ecog.02881)
 
 The figures quoted were checked in the full text for Asamoah et al. (2024) and Rurinda et al. (2020), and in the abstract for the others.
 
@@ -74,3 +74,9 @@ The figures quoted were checked in the full text for Asamoah et al. (2024) and R
 ## Next step
 
 Add seasonal rainfall and mapped soil properties, then repeat the same tests. All 13 countries have now been used, so a clean final test needs trials that are not in this file.
+
+## Reproduce
+
+Follow the steps in [README.md](README.md): download the Carob file, then run `code/build.py`, `code/evaluate.py`, `code/figure.py` and `pytest tests`. `code/build.py` refuses any other version of the file.
+
+[DATA_SOURCES.csv](DATA_SOURCES.csv) gives the citation and licence of every dataset. Two are CC-BY-NC-SA-4.0. They are used in the analysis but left out of `MATCHED_COMPARISONS.csv`.

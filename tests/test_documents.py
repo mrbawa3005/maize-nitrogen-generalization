@@ -107,7 +107,7 @@ def claims(d: pd.DataFrame) -> dict[str, list[str]]:
 
 # Settings, dates and citations that no result can confirm.
 FIXED = {
-    "REPORT.md": ["C6DIIC", "Version 2, 24 December 2026", "downloaded 24 December 2026", "Figure 1", "figure1.png", "95%", "1-degree", "about 1 km",
+    "REPORT.md": ["C6DIIC", "CC-BY-NC-SA-4.0", "Version 2, 24 December 2026", "downloaded 24 December 2026", "Figure 1", "figure1.png", "95%", "1-degree", "about 1 km",
                   "b × N²", "5, 10 or 15 kg", "At a cost of 10 kg", "0.63", "482 trials",
                   "5 × 10-fold", "R² of about 0.96", "and 0.17", "average of 18 kg", "Heliyon 10(17), e37065", "Agronomy Journal 117(6), e70206",
                   "Technology 13, 101823", "Systems 180, 102790", "Ecography 40(8), 913-929", "10.1016/j.heliyon.2024.e37065",
