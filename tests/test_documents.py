@@ -113,7 +113,7 @@ FIXED = {
                   "Technology 13, 101823", "Systems 180, 102790", "Ecography 40(8), 913-929", "10.1016/j.heliyon.2024.e37065",
                   "10.1002/agj2.70206", "10.1016/j.atech.2026.101823", "10.1016/j.agsy.2020.102790", "10.1111/ecog.02881",
                   "(2024)", "(2025)", "(2026)", "(2020)", "(2017)"],
-    "README.md": ["LICENSE-CC-BY-4.0.md", "Figure 1", "figure1.png", "95%", "1-degree", "Python 3.12", "3.13", "3.12", "11.9 MB", "8 cores", "CC BY 4.0"],
+    "README.md": ["10.5281/zenodo.25602476", "version 2.0.0", "LICENSE-CC-BY-4.0.md", "Figure 1", "figure1.png", "95%", "1-degree", "Python 3.12", "3.13", "3.12", "11.9 MB", "8 cores", "CC BY 4.0"],
     "PLAN.md": ["24 December 2026", "95%", "50 km", "1-degree", "5, 10 and 15 kg", "20 comparisons", "between -200 and +50 kg/ha",
                 "instead of 4,000", "version 1", "Version 2", "version 2"],
 }

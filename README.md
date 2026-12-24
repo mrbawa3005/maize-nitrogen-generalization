@@ -45,4 +45,4 @@ Data: the original authors in `DATA_SOURCES.csv`, standardised by [Carob](https:
 
 Licence: MIT for the code (`LICENSE`), CC BY 4.0 for the report, figures and tables (`LICENSE-CC-BY-4.0.md`).
 
-Author: Suhuyine Bawa. Not peer reviewed. To cite this work, use `CITATION.cff`.
+Author: Suhuyine Bawa. Not peer reviewed. To cite this work, use `CITATION.cff` or the DOI of version 2.0.0: [10.5281/zenodo.25602476](https://doi.org/10.5281/zenodo.25602476).

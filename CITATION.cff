@@ -3,6 +3,8 @@ message: "If you use this work, please cite it as below and cite the original da
 type: software
 title: "Can a model predict how much maize nitrogen will add on a farm it has never seen?"
 version: "2.0.0"
+doi: 10.5281/zenodo.25602476
+date-released: "2026-12-24"
 authors:
   - family-names: Bawa
     given-names: Suhuyine
