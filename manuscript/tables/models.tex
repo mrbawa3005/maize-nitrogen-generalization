@@ -1,0 +1,12 @@
+\begin{tabularx}{\textwidth}{@{}l L r r r r@{}}\toprule
+Model & Predictors & Random & Spatial block & Country & Trial programme \\ \midrule
+Mean gain & none & −47\phantom{$^{+}$} & −45\phantom{$^{+}$} & −61\phantom{$^{+}$} & −34\phantom{$^{+}$} \\
+Ridge regression & nutrients, N$^2$ & 34\phantom{$^{+}$} & 7\phantom{$^{+}$} & 3\phantom{$^{+}$} & −91\phantom{$^{+}$} \\
+Random forest & nutrients & 73$^{+}$ & 13\phantom{$^{+}$} & −40\phantom{$^{+}$} & −41\phantom{$^{+}$} \\
+Random forest & nutrients, coordinates & 128$^{+}$ & −27\phantom{$^{+}$} & −30\phantom{$^{+}$} & −70\phantom{$^{+}$} \\
+N curve and neighbours & N, coordinates & 81$^{+}$ & −115\phantom{$^{+}$} & −99\phantom{$^{+}$} & −243\phantom{$^{+}$} \\
+Random forest (primary) & nutrients, site & 157$^{+}$ & −51\phantom{$^{+}$} & −50\phantom{$^{+}$} & −118\phantom{$^{+}$} \\
+Gradient boosting & nutrients, site & 161$^{+}$ & −80\phantom{$^{+}$} & −91\phantom{$^{+}$} & −259$^{-}$ \\
+Random forest & nutrients, site, soil & 155$^{+}$ & −69\phantom{$^{+}$} & −54\phantom{$^{+}$} & −146\phantom{$^{+}$} \\
+Ridge regression & nutrients, N$^2$, site, soil & 64$^{+}$ & −93\phantom{$^{+}$} & −111$^{-}$ & −781$^{-}$ \\
+\bottomrule\end{tabularx}

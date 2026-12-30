@@ -1,7 +1,7 @@
 {
-  "title": "Can a model predict how much maize nitrogen will add on a farm it has never seen?",
+  "title": "Assessing the transferability of maize yield response models to nitrogen fertilisation across African field trials",
   "upload_type": "software",
-  "description": "<p>Code, matched data and report. 5,954 matched nitrogen comparisons from open maize trials in 13 African countries were used to test whether a random forest predicts the yield gain from nitrogen better than a simple curve based on nitrogen rate.</p><p>On shuffled data the forest had 19% lower mean absolute error. On new areas, new countries and new trial programmes it was no better than the curve. In Nigeria, held back and tested once, the two differed by 3 kg/ha (95% range -28 to +51).</p><p>Rainfall was not used and soil data were sparse, so the result applies to these inputs and not to machine learning in general. Not peer reviewed.</p><p>The shared table holds 5,468 comparisons. It leaves out Nigeria and two non-commercial datasets.</p>",
+  "description": "<p>Manuscript, supplementary material, correction notice, code, matched data and result tables. 5,275 matched nitrogen comparisons from open maize trials at 364 locations in 12 African countries were used to test whether machine learning models predict the yield gain from nitrogen better than a quadratic response curve.</p><p>Under random cross-validation a random forest had 15% lower mean absolute error than the curve. When areas, countries or trial programmes were withheld, no improvement was demonstrated for any model. The intervals are wide, and the methods were not shown to be equivalent.</p><p>This version corrects version 2.0.0. Of its 5,519 comparisons, 230 were removed as duplicates confirmed by the sources and 198 as probable duplicates. Comparisons that did not isolate nitrogen were rebuilt or excluded, and trial programmes are now withheld across all files. The economic comparison of version 2.0.0 is withdrawn, and its result for Nigeria was not re-examined. See Correction_Notice.pdf.</p><p>Not peer reviewed. The results apply to the trials analysed and are not fertiliser advice.</p>",
   "creators": [
     {
       "name": "Bawa, Suhuyine"
@@ -11,15 +11,16 @@
   "license": "mit",
   "keywords": [
     "maize",
-    "nitrogen response",
+    "nitrogen",
+    "yield response",
     "fertilizer",
     "sub-Saharan Africa",
     "random forest",
     "spatial cross-validation",
-    "generalization",
+    "model transferability",
     "agronomy"
   ],
-  "notes": "Code: MIT. Report, figures and tables: CC BY 4.0. MATCHED_COMPARISONS.csv is derived from datasets published under CC0 or CC BY. Citations and licences are in DATA_SOURCES.csv.",
+  "notes": "Code: MIT. Text, figures and result tables: CC BY 4.0. Tables with source values keep the licence of each source dataset (CC0 or CC BY). No value from the two datasets with a non-commercial licence is shared. See LICENCES.md and registers/sources.csv.",
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/UNLRGC",
@@ -37,7 +38,27 @@
       "resource_type": "dataset"
     },
     {
-      "identifier": "10.7910/DVN/RKUMXB",
+      "identifier": "10.7910/DVN/C6DIIC",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.25502/20180814/1554/HJ",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.25502/20180814/1135/HJ",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.25502/20180814/1355/HJ",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.25502/20180814/1514/HJ",
       "relation": "isDerivedFrom",
       "resource_type": "dataset"
     },
@@ -47,7 +68,17 @@
       "resource_type": "dataset"
     },
     {
-      "identifier": "10.7910/DVN/C6DIIC",
+      "identifier": "10.25502/20180814/0923/HJ",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.25502/20180814/1446/HJ",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.7910/DVN/RKUMXB",
       "relation": "isDerivedFrom",
       "resource_type": "dataset"
     },
@@ -62,11 +93,6 @@
       "resource_type": "dataset"
     },
     {
-      "identifier": "10.25502/20180814/0923/HJ",
-      "relation": "isDerivedFrom",
-      "resource_type": "dataset"
-    },
-    {
       "identifier": "10.18167/DVN1/IJOA5J",
       "relation": "isDerivedFrom",
       "resource_type": "dataset"
@@ -77,12 +103,7 @@
       "resource_type": "dataset"
     },
     {
-      "identifier": "10.25502/20180814/1554/HJ",
-      "relation": "isDerivedFrom",
-      "resource_type": "dataset"
-    },
-    {
-      "identifier": "10.25502/20180814/1446/HJ",
+      "identifier": "10.7910/DVN/8AJQJJ",
       "relation": "isDerivedFrom",
       "resource_type": "dataset"
     },
@@ -97,22 +118,12 @@
       "resource_type": "dataset"
     },
     {
-      "identifier": "10.7910/DVN/8AJQJJ",
-      "relation": "isDerivedFrom",
-      "resource_type": "dataset"
-    },
-    {
       "identifier": "10.5061/dryad.djh9w0w4m",
       "relation": "isDerivedFrom",
       "resource_type": "dataset"
     },
     {
       "identifier": "10.7910/DVN/6YPPQO",
-      "relation": "isDerivedFrom",
-      "resource_type": "dataset"
-    },
-    {
-      "identifier": "10.25502/20180814/1135/HJ",
       "relation": "isDerivedFrom",
       "resource_type": "dataset"
     },
@@ -127,22 +138,7 @@
       "resource_type": "dataset"
     },
     {
-      "identifier": "10.25502/20180814/1355/HJ",
-      "relation": "isDerivedFrom",
-      "resource_type": "dataset"
-    },
-    {
       "identifier": "10.5281/zenodo.19929127",
-      "relation": "isDerivedFrom",
-      "resource_type": "dataset"
-    },
-    {
-      "identifier": "10.25502/20180814/1514/HJ",
-      "relation": "isDerivedFrom",
-      "resource_type": "dataset"
-    },
-    {
-      "identifier": "10.25502/20180814/1415/HJ",
       "relation": "isDerivedFrom",
       "resource_type": "dataset"
     },
@@ -157,17 +153,42 @@
       "resource_type": "publication-article"
     },
     {
-      "identifier": "10.1002/agj2.70206",
+      "identifier": "10.1038/s43016-021-00370-1",
       "relation": "cites",
       "resource_type": "publication-article"
     },
     {
-      "identifier": "10.1016/j.atech.2026.101823",
+      "identifier": "10.1023/A:1010933404324",
       "relation": "cites",
       "resource_type": "publication-article"
     },
     {
-      "identifier": "10.1016/j.agsy.2020.102790",
+      "identifier": "10.1111/gcb.15261",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/j.agee.2016.05.012",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1111/2041-210X.13650",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/j.fcr.2017.09.026",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/s10705-021-10174-1",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1038/s41467-020-18321-y",
       "relation": "cites",
       "resource_type": "publication-article"
     },
@@ -175,6 +196,27 @@
       "identifier": "10.1111/ecog.02881",
       "relation": "cites",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/j.agee.2020.107165",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/j.gfs.2019.02.001",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.5194/soil-1-491-2015",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/s10705-015-9717-2",
+      "relation": "cites",
+      "resource_type": "publication-article"
     }
-  ]
+  ],
+  "version": "2.1.0"
 }

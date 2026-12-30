@@ -1,0 +1,5 @@
+analysis,scheme,model,comparisons,places,squares,programmes,effective_programmes,mae,curve_mae,reduction,square_low,square_high,programme_low,programme_high,verdict,rows_left_out
+"eligible, scored without Finkolo",shuffled,forest: + location,5254,363,78,33,3.22,914.878,1071.551,156.673,88.522,236.152,105.922,459.181,better,21
+"eligible, scored without Finkolo",area,forest: + location,5254,363,78,33,3.22,1133.838,1082.964,-50.874,-145.53,39.47,-128.969,110.9,inconclusive,21
+"eligible, scored without Finkolo",country,forest: + location,5254,363,78,33,3.22,1119.788,1069.556,-50.232,-105.555,12.997,-93.953,117.797,inconclusive,21
+"eligible, scored without Finkolo",programme,forest: + location,5254,363,78,33,3.22,1230.058,1114.26,-115.798,-207.155,-18.214,-215.473,20.036,inconclusive,21

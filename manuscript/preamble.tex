@@ -1,0 +1,34 @@
+% Shared by the three documents. Compiler: Tectonic (XeTeX), which carries the STIX Two fonts.
+\usepackage{fontspec,amsmath,unicode-math}
+\setmainfont{STIXTwoText}[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+\setmathfont{STIXTwoMath-Regular.otf}
+\usepackage[a4paper,left=18mm,right=18mm,top=21.5mm,bottom=18.5mm,headheight=12pt,headsep=6mm,footskip=9mm,columnsep=8mm]{geometry}
+\usepackage[protrusion=true]{microtype}
+\usepackage{booktabs,array,tabularx,longtable,graphicx,xcolor,titlesec,fancyhdr,caption,natbib,balance,enumitem,placeins}
+\usepackage[hyphens]{url}
+\usepackage[hidelinks,unicode]{hyperref}
+\graphicspath{{figures/}}
+\input{values.tex}
+\urlstyle{same}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\newcommand{\note}[1]{\par\vspace{5pt plus 2pt}\noindent\textbf{#1}\enspace}
+\newcommand{\kgha}{kg~ha\textsuperscript{$-$1}}
+\newcommand{\tha}{t~ha\textsuperscript{$-$1}}
+\setlength{\parindent}{1.1em}
+\setlength{\bibsep}{0.5pt plus 1pt}
+\setlength{\emergencystretch}{1.5em}
+\hyphenpenalty=300 \clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+\titleformat{\section}{\normalfont\bfseries\large}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\bfseries}{\thesubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{13pt plus 3pt minus 2pt}{5pt plus 1pt}
+\titlespacing*{\subsection}{0pt}{10pt plus 2pt minus 2pt}{3pt plus 1pt}
+\captionsetup{font={small},labelfont=bf,labelsep=period,justification=justified,singlelinecheck=false,skip=6pt}
+\captionsetup[table]{skip=4pt}
+\setlist{leftmargin=1.4em,itemsep=2pt,topsep=3pt,parsep=0pt}
+\renewcommand{\arraystretch}{1.16}
+\renewcommand{\topfraction}{0.96}\renewcommand{\dbltopfraction}{0.96}\renewcommand{\textfraction}{0.04}\renewcommand{\floatpagefraction}{0.86}\renewcommand{\dblfloatpagefraction}{0.75}
+\setcounter{topnumber}{3}\setcounter{dbltopnumber}{3}\setcounter{totalnumber}{5}
+\setlength{\textfloatsep}{14pt plus 3pt minus 3pt}\setlength{\dbltextfloatsep}{14pt plus 3pt minus 3pt}\setlength{\floatsep}{12pt plus 3pt minus 2pt}\setlength{\dblfloatsep}{12pt plus 3pt minus 2pt}
+\setlength{\LTleft}{0pt}\setlength{\LTright}{0pt}\setlength{\LTcapwidth}{\textwidth}\setlength{\LTpre}{8pt}\setlength{\LTpost}{10pt}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}

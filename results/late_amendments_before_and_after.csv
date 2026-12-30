@@ -1,0 +1,37 @@
+analysis,scheme,before_comparisons,before_reduction,before_square_low,before_square_high,before_programme_low,before_programme_high,before_verdict,after_comparisons,after_reduction,after_square_low,after_square_high,after_programme_low,after_programme_high,after_verdict
+eligible,area,5336,-14.54,-109.236,82.866,-106.55,222.969,inconclusive,5275,-51.024,-146.709,38.985,-128.861,110.9,inconclusive
+verified,area,2356,-88.854,-275.987,97.145,-128.526,118.65,inconclusive,1888,-96.108,-288.326,105.65,-137.269,103.397,inconclusive
+eligible,country,5336,-56.302,-120.903,13.601,-105.232,113.495,inconclusive,5275,-50.064,-105.191,13.34,-93.644,117.797,inconclusive
+verified,country,2356,-105.346,-228.844,54.281,-131.627,75.284,inconclusive,1888,-87.534,-218.864,69.804,-110.396,111.391,inconclusive
+eligible,programme,5336,-121.982,-233.149,-7.781,-213.193,33.655,inconclusive,5275,-117.598,-210.96,-19.375,-216.064,20.036,inconclusive
+verified,programme,2356,-20.057,-110.668,116.693,-93.078,68.57,inconclusive,1888,-29.306,-178.524,123.278,-70.987,84.787,inconclusive
+eligible,shuffled,5336,151.743,83.093,232.554,95.985,479.344,better,5275,156.67,89.089,237.284,106.139,459.181,better
+verified,shuffled,2356,112.544,18.857,226.226,86.48,305.45,better,1888,90.915,-20.37,205.574,82.353,285.512,inconclusive
+no suspected copies,area,5305,-19.971,-116.107,80.447,-119.057,224.157,inconclusive,5034,-44.927,-148.814,65.259,-137.877,181.663,inconclusive
+moisture as reported,area,5336,-0.589,-93.631,91.207,-74.658,229.838,inconclusive,5275,-43.884,-136.129,46.187,-109.064,130.874,inconclusive
+unstated moisture taken as dry,area,5336,0.426,-105.346,105.941,-82.487,265.603,inconclusive,5275,-45.699,-145.664,53.943,-117.149,154.791,inconclusive
+potassium known,area,3395,-14.507,-145.057,107.409,-55.227,130.828,inconclusive,3381,-35.802,-169.455,93.763,-89.98,120.199,inconclusive
+without FAO,area,2973,19.11,-140.24,178.38,-36.856,283.312,inconclusive,2979,-0.65,-153.208,161.09,-60.631,285.051,inconclusive
+programme and file held out,area,5336,-14.54,-109.236,82.866,-106.55,222.969,inconclusive,5275,-51.024,-146.709,38.985,-128.861,110.9,inconclusive
+no suspected copies,country,5305,-49.506,-117.332,25.242,-104.385,119.385,inconclusive,5034,-55.994,-121.553,13.123,-95.834,115.279,inconclusive
+moisture as reported,country,5336,-36.821,-87.586,23.228,-74.813,129.061,inconclusive,5275,-38.252,-83.14,16.636,-72.151,119.28,inconclusive
+unstated moisture taken as dry,country,5336,-39.462,-97.399,27.6,-84.761,151.741,inconclusive,5275,-40.16,-93.658,25.419,-81.575,134.22,inconclusive
+potassium known,country,3395,-36.536,-123.09,58.119,-88.228,34.776,inconclusive,3381,-35.516,-116.636,55.565,-81.824,34.316,inconclusive
+without FAO,country,2973,-42.148,-128.485,74.544,-155.844,111.936,inconclusive,2979,-63.127,-155.601,55.375,-192.342,81.194,inconclusive
+programme and file held out,country,5336,-56.302,-120.903,13.601,-105.232,113.495,inconclusive,5275,-50.064,-105.191,13.34,-93.644,117.797,inconclusive
+no suspected copies,programme,5305,-115.633,-228.665,-0.882,-211.307,29.011,inconclusive,5034,-137.79,-244.881,-31.445,-222.046,11.938,inconclusive
+moisture as reported,programme,5336,-134.114,-269.907,2.723,-229.941,54.763,inconclusive,5275,-122.342,-215.022,-19.548,-207.535,34.986,inconclusive
+unstated moisture taken as dry,programme,5336,-143.675,-288.01,4.758,-248.06,63.865,inconclusive,5275,-140.786,-257.681,-15.405,-233.415,44.272,inconclusive
+potassium known,programme,3395,-19.46,-78.986,55.715,-52.495,22.149,inconclusive,3381,-22.289,-73.646,47.272,-64.146,11.399,inconclusive
+without FAO,programme,2973,8.297,-123.01,138.033,-461.056,96.57,inconclusive,2979,20.822,-109.126,150.223,-444.742,110.727,inconclusive
+programme and file held out,programme,5336,-94.821,-210.394,19.504,-134.95,100.027,inconclusive,5275,-62.818,-130.821,12.776,-118.595,97.086,inconclusive
+no suspected copies,shuffled,5305,151.949,84.359,231.316,97.598,472.739,better,5034,153.182,91.509,231.932,103.728,463.896,better
+moisture as reported,shuffled,5336,151.121,83.336,229.04,98.986,473.97,better,5275,154.171,86.323,233.409,105.654,455.473,better
+unstated moisture taken as dry,shuffled,5336,173.497,96.756,261.747,114.382,538.539,better,5275,176.465,98.871,267.068,120.671,521.966,better
+potassium known,shuffled,3395,109.168,44.465,188.296,73.223,316.653,better,3381,102.984,36.895,181.449,70.878,308.004,better
+without FAO,shuffled,2973,200.302,95.156,340.837,131.76,553.98,better,2979,182.305,70.126,331.089,109.877,564.42,better
+programme and file held out,shuffled,5336,151.743,83.093,232.554,95.985,479.344,better,5275,156.67,89.089,237.284,106.139,459.181,better
+"eligible, scored on verified",shuffled,2356,108.968,-0.607,241.562,72.525,400.944,inconclusive,1888,102.233,-3.945,224.843,84.492,405.334,inconclusive
+"eligible, scored on verified",area,2356,-102.95,-257.568,67.585,-146.128,112.191,inconclusive,1888,-133.097,-300.376,36.472,-158.725,110.312,inconclusive
+"eligible, scored on verified",country,2356,-78.238,-183.282,37.701,-107.512,115.782,inconclusive,1888,-61.303,-147.577,48.579,-89.01,112.261,inconclusive
+"eligible, scored on verified",programme,2356,-127.574,-323.217,94.392,-163.978,78.745,inconclusive,1888,-87.656,-249.911,103.35,-114.559,77.04,inconclusive

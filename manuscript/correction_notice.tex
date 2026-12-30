@@ -1,0 +1,48 @@
+\documentclass[10pt]{article}
+\input{preamble.tex}
+\hypersetup{pdftitle={Correction notice: Can a model predict how much maize nitrogen will add on a farm it has never seen?},pdfauthor={Suhuyine Bawa},pdfsubject={Corrects version 2.0.0}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize Published with version 2.1.0. 30 December 2026}\fancyfoot[R]{\footnotesize\thepage}
+\geometry{top=15mm,bottom=17mm}\setlength{\intextsep}{7pt}\titlespacing*{\section}{0pt}{9pt}{4pt}
+\begin{document}
+\begin{center}
+{\large Correction notice\par}\vspace{6pt}
+{\fontsize{15}{19}\selectfont\bfseries Can a model predict how much maize nitrogen will add\\ on a farm it has never seen?\par}
+\vspace{8pt}{Suhuyine Bawa\par}\vspace{3pt}
+{\small Version 2.0.0, released 24 December 2026, doi:\doi{10.5281/zenodo.25602476}\par}
+\end{center}
+\vspace{2pt}\noindent\rule{\textwidth}{0.4pt}\par\vspace{6pt}
+
+\noindent This notice concerns errors found in the data and in some statements of version 2.0.0. The corrected analysis is reported in the manuscript ``Assessing the transferability of maize yield response models to nitrogen fertilisation across African field trials''. Version 2.0.0 remains available unchanged.
+
+\section*{Effect on the conclusions}
+
+The principal conclusion is unchanged. A random forest predicted the yield gain from nitrogen (N) better than a quadratic N curve under random cross-validation, and no improvement was demonstrated when areas, countries or trial programmes were withheld. The advantage under random cross-validation is smaller than reported (\val{all_shuffled_pct}\% instead of \val{old_shuffled_pct}\%). The statement that the forest was worse on withheld trial programmes is weakened: the corrected estimate remains negative, but its interval over programmes includes zero.
+
+\begin{table}[!ht]
+\caption*{\textbf{Table 1.} Reduction in mean absolute error (\kgha) of the random forest with site variables relative to the N curve, with 95\% intervals. Positive values favour the forest.}
+\footnotesize\input{tables/notice.tex}
+
+\vspace{3pt}Version 2.0.0 withheld and resampled datasets where the corrected analysis uses trial programmes, so the last row does not compare identical tests.
+\end{table}
+
+\section*{Errors corrected}
+
+\begin{enumerate}
+\item \textbf{Duplicate trials.} Of the \val{v1_n} contrasts used for training and validation, \val{v1_copies} were excluded as duplicates. They carried \val{v1_copies_weight}\% of the location weight. The sources confirm \val{v1_copies_sure} of them; the other \val{v1_copies_likely} are probable duplicates identified from matching records.
+\item \textbf{Contrasts that did not isolate N.} Some averages combined plots under different treatments, such as manure, rainfall or mulch. A total of \val{v1_rebuilt} contrasts were rebuilt from the appropriate plots. Another \val{v1_faulty} were excluded because the control had received fertiliser, the records were contradictory or the yield scale was undocumented, or because no valid control remained. The other \val{v1_kept} contrasts retained the same yield values.
+\item \textbf{Use of a variable measured after treatment.} Plant counts at harvest had been used for matching in two datasets and have been removed.
+\item \textbf{Trial programmes.} The test described as withholding a trial programme withheld one data file, while trials of the same programme could remain in training. Programmes are now withheld across all files.
+\item \textbf{Grain moisture.} Yields on different moisture bases were combined without mention. They are now converted to 12.5\% moisture where the source allows it. The basis is unknown for \val{all_no_moisture}\% of the location weight.
+\item \textbf{Variation between locations.} The share of residual variation associated with location is \val{tied}, not 0.50.
+\item \textbf{Statement on the Nigerian data.} The third limitation of the report states that the largest compilation holds 84\% of the Nigerian rows. The statement interchanged datasets GXUNAZ and UNLRGC and is withdrawn.
+\end{enumerate}
+
+\section*{Results no longer supported or not re-examined}
+
+The economic comparison at three N costs is withdrawn, because it combined different treatments in one decision, and has not been recalculated. The result for Nigeria (a reduction of 3~\kgha, interval $-28$ to 51) was not re-examined. Those data were reserved for a single test and have not been opened again. The errors described above may also affect them, so the result should be regarded as unverified.
+
+\section*{Remaining uncertainty}
+
+The corrected data include \val{all_suspected} contrasts from suspected duplicates and \val{rwanda_n} contrasts from Rwandan trials, most of which show unexplained constant differences between sets of plots. The conclusions did not depend on either group. Two trial programmes hold \val{top_two}\% of the weight, and the results apply to the trials analysed. The Supplementary Material documents each point.
+\end{document}

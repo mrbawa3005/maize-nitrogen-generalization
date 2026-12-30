@@ -1,0 +1,14 @@
+rule,what,supported_by,evidence
+C1,Same publication in two compilations,source,Both files cite Negash et al. 2021 or Pasley et al. 2019 for the same sites
+C2,Same sites and rates as a trial in another compilation,matching records,"Breure et al. 2023 and Pasley et al. 2019 give the same three sites and the same nitrogen rates. The yields differ in level"
+C3,Same trial in another literature compilation,matching records,"Bertoua, 1981 and 1982, same nitrogen rates. 11 of 12 yields are equal"
+C4,Same trial in another literature compilation,matching records,"Aykel, same nitrogen rates. All 12 yields are equal. The years given differ"
+C5,AfSIS field also held as dry plot yields,source,Same AfSIS field code. The plot file states its moisture
+C6,AfSIS field also held as dry means,source,Same AfSIS field code. The copy kept states its moisture
+C7,Whole response curve entered twice,matching records,"Same dataset, place, P and K rates, recorded management and yields at every nitrogen rate. The name, season or date differs"
+C8,Trial repeated under another name,matching records,At least 85% of the plot records are equal and no recorded management contradicts it
+X1,Zero-nitrogen plot that received an NPK product,source,The treatment label names Yara Mila Cereal
+X2,Phosphorus rate contradicts the treatment label,source,The label and the recorded rate of the same plot disagree
+X3,Embu trial on an undocumented higher yield scale,source,The same trial is present in another file with a documented scale
+X4,Yield of a plant part other than grain,source,The file names the plant part. No plot was affected
+M1,No control on the same full background,source,No zero-nitrogen plot has the same recorded management

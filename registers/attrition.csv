@@ -1,0 +1,15 @@
+﻿fate,reason,comparisons,v1_weight_pct,sources
+kept,,4880,65.4,"4DDPFG, 6YPPQO, 8AJQJJ, AfSIS 0923, AfSIS 1135, AfSIS 1355, AfSIS 1514, C6DIIC, DLTQWR, GXUNAZ, IJOA5J, RKUMXB, TROYBD, UNLRGC, be9y-xh75_d, fg15tg2, j3tx95xhc, zenodo.19929127"
+rebuilt,,181,6.8,"AfSIS 0923, AfSIS 1355, AfSIS 1554, GKONUQ, GXUNAZ, IJOA5J, OTFXKE, RKUMXB, TROYBD, fg15tg2, zenodo.19929127"
+removed,C1 same publication as j3tx95xhc,16,0.6,djh9w0w4m
+removed,C2 same sites and rates as the Pasley trial in j3tx95xhc,9,0.4,w6w2-6p25_d
+removed,C3 same trial as 21_Bertoua in DLTQWR,4,0.2,TROYBD
+removed,C4 same trial as Desta 2015 in RKUMXB,2,0.0,8AJQJJ
+removed,C5 AfSIS field also held as dry plot yields,174,17.4,GXUNAZ
+removed,C6 AfSIS field also held as dry means; this copy has no stated moisture,40,5.6,"AfSIS 0923, AfSIS 1446"
+removed,C7 whole response curve entered twice,83,0.2,"UNLRGC, fg15tg2"
+removed,"C8 same plot records as a trial under another name, year or place",100,1.9,"C6DIIC, UNLRGC, fg15tg2"
+removed,M1 no control with the same full background,2,0.1,GKONUQ
+removed,X1 plot recorded at zero nitrogen received an NPK product,6,0.1,6YPPQO
+removed,X2 phosphorus rate contradicts the treatment label,6,1.2,TROYBD
+removed,"X3 same Embu trial as be9y-xh75, yields on an undocumented higher scale",16,0.0,OTFXKE

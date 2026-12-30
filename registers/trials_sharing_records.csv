@@ -1,0 +1,33 @@
+﻿trial_a,trial_b,same,records_a,records_b,share,plots_a,plots_b,contradiction,both_kept,apart,treated_as
+AfSIS 1554 | Thuc2010012 | 2010 | Malawi,C6DIIC | Thuc2009062 | 2009 | Malawi,9,10,9,1.0,10,9,,False,,copy
+fg15tg2 | Mlingano 15 | 2015 | Tanzania,fg15tg2 | Muheza 15 | 2015 | Tanzania,63,63,63,1.0,63,63,,False,,copy
+fg15tg2 | 2015A Bugesera_F20 | 2014 | Rwanda,fg15tg2 | 2015A Bugesera_F22 | 2014 | Rwanda,16,32,16,1.0,97,32,,False,,copy
+UNLRGC | J. LEKGETHOBotswanaRAMATLABAMAJ. LEKGETHO1971-721 | 1971 | Botswana,UNLRGC | RAMATLABAMABotswanaSOUTHERN REGIONRAMATLABAMA19695 | 1969 | Botswana,9,9,9,1.0,10,10,,False,,copy
+UNLRGC | J. LEKGETHOBotswanaRAMATLABAMAJ. LEKGETHO1971-722 | 1971 | Botswana,UNLRGC | RAMATLABAMABotswanaSOUTHERN REGIONRAMATLABAMA1971-721 | 1971 | Botswana,9,9,9,1.0,10,10,,False,,copy
+UNLRGC | GATHWANEBotswanaSOUTHERN REGIONGATHWANE1971-721 | 1971 | Botswana,UNLRGC | SAM NNEBotswanaGATHWANESAM NNE1971-721 | 1971 | Botswana,8,9,8,1.0,10,9,,False,,copy
+UNLRGC | HEBRONBotswanaSOUTHERN REGIONHEBRON19692 | 1969 | Botswana,UNLRGC | J. DITLHABIBotswanaHEBRONJ. DITLHABI1971-721 | 1971 | Botswana,9,9,9,1.0,10,10,,False,,copy
+UNLRGC | HEBRONBotswanaSOUTHERN REGIONHEBRON1971-722 | 1971 | Botswana,UNLRGC | J. DITLHABIBotswanaHEBRONJ. DITLHABI1971-722 | 1971 | Botswana,9,18,9,1.0,20,10,,False,,copy
+UNLRGC | BODIBABotswanaSOUTHERN REGIONBODIBA1971-721 | 1971 | Botswana,UNLRGC | M. FORANSEBotswanaBODIBAM. FORANSE1971-721 | 1971 | Botswana,9,9,9,1.0,10,10,,False,,copy
+UNLRGC | MANKATanzaniaKILIMANJAROMANKA1985-864 | 1985 | Tanzania,UNLRGC | MANKATanzaniaKILIMANJAROMANKA1985-868 | 1985 | Tanzania,6,6,6,1.0,7,7,,False,,copy
+UNLRGC | B. SECHOGOBotswanaHEBRONB. SECHOGO1971-722 | 1971 | Botswana,UNLRGC | HEBRONBotswanaSOUTHERN REGIONHEBRON1971-722 | 1971 | Botswana,9,9,18,1.0,10,20,,False,,copy
+UNLRGC | BODIBABotswanaSOUTHERN REGIONBODIBA19691 | 1969 | Botswana,UNLRGC | K. KEIRETSWEBotswanaBODIBAK. KEIRETSWE1971-721 | 1971 | Botswana,9,9,9,1.0,10,10,,False,,copy
+UNLRGC | G. MOSWEUBotswanaGATHWANEG. MOSWEU1971-721 | 1971 | Botswana,UNLRGC | GATHWANEBotswanaSOUTHERN REGIONGATHWANE19692 | 1969 | Botswana,9,9,10,1.0,10,10,,False,,copy
+UNLRGC | MANKATanzaniaKILIMANJAROMANKA1985-862 | 1985 | Tanzania,UNLRGC | MANKATanzaniaKILIMANJAROMANKA1985-866 | 1985 | Tanzania,6,6,6,1.0,7,7,,False,,copy
+UNLRGC | MANKATanzaniaKILIMANJAROMANKA1985-861 | 1985 | Tanzania,UNLRGC | MANKATanzaniaKILIMANJAROMANKA1985-865 | 1985 | Tanzania,6,6,6,1.0,7,7,,False,,copy
+UNLRGC | MANKATanzaniaKILIMANJAROMANKA1985-863 | 1985 | Tanzania,UNLRGC | MANKATanzaniaKILIMANJAROMANKA1985-867 | 1985 | Tanzania,6,6,6,1.0,7,7,,False,,copy
+fg15tg2 | 2015A Bugesera_F21 | 2014 | Rwanda,fg15tg2 | 2015A Ngoma_F26 | 2014 | Rwanda,29,30,83,0.967,32,96,,False,,copy
+UNLRGC | B. SECHOGOBotswanaHEBRONB. SECHOGO1971-721 | 1971 | Botswana,UNLRGC | HEBRONBotswanaSOUTHERN REGIONHEBRON19691 | 1969 | Botswana,8,9,9,0.889,10,10,,False,,copy
+C6DIIC | Thuc2009151 | 2009 | Malawi,GXUNAZ | SidiLR10012 |  | Kenya,6,10,8,0.75,10,8,,True,country,suspected
+fg15tg2 | ZM_Mt. Makulu_2014 | 2014 | Zambia,fg15tg2 | ZM_Mt. Makulu_2015 | 2015 | Zambia,68,94,94,0.723,96,96,,True,,suspected
+fg15tg2 | 2015A Ngoma_F25 | 2014 | Rwanda,fg15tg2 | 2015A Ngoma_F26 | 2014 | Rwanda,33,48,83,0.688,65,96,,True,,suspected
+fg15tg2 | ZM_Msekera_2014 | 2014 | Zambia,fg15tg2 | ZM_Msekera_2015 | 2015 | Zambia,48,73,71,0.676,96,96,variety,True,,suspected
+fg15tg2 | ZM_Choma_2014 | 2014 | Zambia,fg15tg2 | ZM_Choma_2015 | 2015 | Zambia,28,42,48,0.667,42,48,variety,True,,suspected
+fg15tg2 | 2015A Bugesera_F22 | 2014 | Rwanda,fg15tg2 | 2015A Ngoma_F26 | 2014 | Rwanda,10,16,83,0.625,32,96,,False,,suspected
+fg15tg2 | 2015A Ngoma_F24 | 2014 | Rwanda,fg15tg2 | 2015A Ngoma_F26 | 2014 | Rwanda,19,31,83,0.613,31,96,,True,,suspected
+fg15tg2 | 2015A Bugesera_F18 | 2014 | Rwanda,fg15tg2 | 2015A Bugesera_F20 | 2014 | Rwanda,18,31,32,0.581,32,97,,True,,suspected
+fg15tg2 | 2015A Bugesera_F21 | 2014 | Rwanda,fg15tg2 | 2015A Ngoma_F25 | 2014 | Rwanda,17,30,48,0.567,32,65,,False,,suspected
+fg15tg2 | 2015A Bugesera_F20 | 2014 | Rwanda,fg15tg2 | 2015A Nyagatare_F27 | 2014 | Rwanda,18,32,83,0.562,97,128,,True,map square,suspected
+fg15tg2 | 2014B Ngoma_F1 | 2014 | Rwanda,fg15tg2 | 2014B Ngoma_F2 | 2014 | Rwanda,32,72,57,0.561,96,64,,True,,suspected
+fg15tg2 | 2015A Bugesera_F18 | 2014 | Rwanda,fg15tg2 | 2015A Nyagatare_F27 | 2014 | Rwanda,17,31,83,0.548,32,128,,True,map square,suspected
+fg15tg2 | 2015A Bugesera_F19 | 2014 | Rwanda,fg15tg2 | 2015A Nyagatare_F27 | 2014 | Rwanda,16,30,83,0.533,31,128,,True,map square,suspected
+fg15tg2 | 2015A Bugesera_F18 | 2014 | Rwanda,fg15tg2 | 2015A Bugesera_F19 | 2014 | Rwanda,15,31,30,0.5,32,31,,True,,suspected

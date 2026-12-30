@@ -1,0 +1,231 @@
+\documentclass[10pt,twocolumn]{article}
+\input{preamble.tex}
+\hypersetup{pdftitle={Assessing the transferability of maize yield response models to nitrogen fertilisation across African field trials},pdfauthor={Suhuyine Bawa},pdfsubject={Version 2.1.0, not peer reviewed}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0.4pt}
+\fancyhead[L]{\small\itshape S. Bawa}\fancyhead[R]{\small\itshape Transferability of maize nitrogen response models}
+\fancyfoot[R]{\footnotesize\thepage}
+\fancypagestyle{first}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[R]{\footnotesize\thepage}}
+\begin{document}
+\twocolumn[{%
+\begin{center}
+{\fontsize{16.5}{21}\selectfont\bfseries Assessing the transferability of maize yield response models\\ to nitrogen fertilisation across African field trials\par}
+\vspace{9pt}{\large Suhuyine Bawa\par}
+\vspace{4pt}{\small Independent researcher, Chambéry, France\par}
+\end{center}
+\vspace{4pt}\noindent\rule{\textwidth}{0.4pt}\par\vspace{5pt}
+\noindent\begin{minipage}{\textwidth}\small
+\textbf{Abstract}\par\vspace{3pt}
+Machine learning models trained on compiled field trials are used to estimate how maize yield responds to fertiliser in places without trials. Their usefulness depends on whether they predict better than a simple response curve at sites that differ from the training data. We assembled \val{all_n} contrasts between maize grown with and without nitrogen (N) under otherwise matched treatments, from \val{all_places} locations and \val{all_programmes} trial programmes in \val{all_countries} African countries. A random forest using nutrient rates, manure, coordinates, elevation, year and trial setting was compared with a quadratic N response curve under random, spatial block, country and trial programme cross-validation. Under random cross-validation the forest reduced the location-weighted mean absolute error (MAE) by \val{all_shuffled_red}~\kgha{} (\val{all_shuffled_pct}\%; 95\% interval over map squares \val{all_shuffled_sq}). When map squares, countries or programmes were withheld, the reductions were \val{all_area_red}, \val{all_country_red} and \val{all_programme_red}~\kgha, and none was distinguishable from zero under both resampling schemes. None of eight alternative models improved on the curve in these designs. The curve itself had an MAE of \val{all_country_curve} to \val{all_programme_curve}~\kgha, similar in size to the mean yield gain of \val{all_gain}~\kgha. Because two programmes contributed \val{top_two}\% of the weight, the intervals are approximate and moderate gains or losses remain possible. Random cross-validation gave a more favourable assessment than any test of transfer. Models of N response should be evaluated by withholding whole areas and programmes before they inform recommendations.\par\vspace{5pt}
+\textbf{Keywords:} maize; nitrogen; yield response; sub-Saharan Africa; random forest; spatial cross-validation; model transferability
+\end{minipage}\par\vspace{6pt}
+\noindent\rule{\textwidth}{0.4pt}\par\vspace{14pt}
+}]
+\thispagestyle{first}
+
+\section{Introduction}
+
+Nitrogen (N) is the nutrient that most often limits maize in the smallholder systems of sub-Saharan Africa, and increasing its supply is a condition for closing yield gaps in the region \citep{kihara2016,tenberge2019}. The return on fertiliser is nevertheless uncertain for an individual field. Maize yield increased by less than 0.5~\tha{} in up to 68\% of the fields of some study areas and seasons \citep{roobroeck2021}, and in western Kenya the response to N differed strongly between neighbouring farms and changed over successive seasons \citep{njoroge2017}. Such variation has motivated recommendations adapted to local conditions \citep{vanlauwe2015}.
+
+Compilations of field trials offer one route to local estimates. Models fitted to several thousand observations have been used to map the yield response of maize to fertiliser across the subcontinent \citep{bonilla2021} and to predict yield and agronomic efficiency within a country \citep{asamoah2024}. These applications share an assumption: the relations learned at trial sites hold at places where no trial was conducted.
+
+Whether this assumption holds depends on how the model is evaluated. Observations from one field, season or experiment resemble each other. When they are divided at random between training and test sets, a flexible model can recognise the site rather than the process that governs the response, and the estimated error is too low \citep{roberts2017}. In a study of forest biomass, a model that appeared accurate under random cross-validation had almost no predictive ability once the test data were separated in space \citep{ploton2020}. Predictions are also unreliable where the predictors take values that were absent from training \citep{meyer2021}. Trial compilations contain an additional level of dependence, since programmes differ in protocol, crop management, period and region.
+
+Two properties of compiled trials complicate the evaluation further. A yield gain is meaningful only if the plots with and without N were otherwise treated alike, which requires that phosphorus (P), potassium (K), organic inputs and management be matched. The same trial may also appear in several compilations, and undetected duplicates place identical observations on both sides of a validation split.
+
+This study assessed whether machine learning models predict the yield gain of maize from N better than a simple response curve when they are transferred to new conditions. The objectives were (i) to construct a set of matched N contrasts from African field trials with documented evidence for each contrast, (ii) to compare predictive error under random cross-validation and when spatial blocks, countries or trial programmes are withheld, and (iii) to determine how far the conclusions depend on uncertain records, on the yield basis and on individual programmes.
+
+\section{Materials and methods}
+
+\subsection{Trial data}
+
+Plot data were obtained from the agronomy archive of Carob, an open project that converts published trial data to a common format \citep{carob2026}. The version of 21 December 2026 was used and is identified by its checksum in the project files. Plots of maize in Africa were retained when grain yield, N rate, P rate and coordinates were available, yield did not exceed 16~\tha{} and the N rate did not exceed 300~\kgha. Nigerian trials, which had formed the final test set of an earlier version of this study, were excluded before the analysis. After matching, \val{datasets_used} source datasets contributed contrasts (Supplementary Table~S1).
+
+\begin{figure*}[t]\centering
+\includegraphics{evidence.pdf}
+\caption{Origin of the nitrogen contrasts. (a) Trial locations; triangles, at least one higher-confidence contrast; open circles, conditional contrasts only. Shaded countries contributed data. (b) Share of the total location weight by trial programme and class of evidence. AfSIS, Africa Soil Information Service; FAO, Food and Agriculture Organization; OFRA, Optimising Fertilizer Recommendations in Africa. Two locations under a non-commercial licence are omitted. Outlines: Natural Earth.}
+\label{fig:evidence}
+\end{figure*}
+
+Grain moisture is a source of systematic difference between datasets. Yields were converted to 12.5\% moisture where the source states the moisture content or where the same plots are documented on a dry basis elsewhere. Yields of unstated moisture were kept as reported and examined in sensitivity analyses. Stated moisture covers \val{all_moisture}\% of the location weight defined in Section~\ref{sec:weights}.
+
+\subsection{Matched nitrogen contrasts}
+
+The response variable was the yield gain from N,
+\begin{equation}
+g_{ij}=\bar{y}_{ij}-\bar{y}_{i0},
+\label{eq:gain}
+\end{equation}
+where $\bar{y}_{ij}$ is the mean yield at N rate $j$ under background $i$ and $\bar{y}_{i0}$ is the mean yield of the plots without N under the same background. A background comprises the trial, its location, date and season, the rates of P, K and other nutrients, organic inputs, variety, cropping system, tillage, residue, water and crop protection practices, and the part of the treatment label that does not refer to N. Plots had to agree on all specified matching variables simultaneously (Supplementary Section S1.2). Unrecorded values formed a separate category. Where replicates were recorded, both treatments were taken from the same replicate before averaging. The type of N fertiliser and the number of applications were not matched, because they form part of the N treatment. Variables measured after treatment, such as plant counts at harvest, were used neither for matching nor for prediction. One control mean may serve several N rates: \val{all_controls} control groups support the \val{all_n} contrasts.
+
+Plots were excluded when the control had received an NPK product, when the recorded P rate contradicted the treatment label or when yields were on an undocumented scale. An experiment held in several sources was counted once. Duplicates were identified from the publication, field code and design given by the sources or, where these were silent, from matching records. Two trials were treated as duplicates when at least 85\% of the plot records of the smaller one, defined by N rate, P rate and yield, also occurred in the other and no recorded management contradicted it. Pairs sharing 50 to 85\% of records were retained and flagged as suspected duplicates. The rules and the number of contrasts affected by each are listed in Supplementary Table~S3.
+
+\subsection{Evidence classes}
+
+Contrasts were divided into two classes. \emph{Higher-confidence} contrasts come from sources that describe the experimental design, identify both treatments through plot records or stated replicate means, and give the rates of P and K. \emph{Conditional} contrasts lack part of this information or come from records with an unexplained feature, although nothing in them contradicts the comparison. The classification refers to the N contrast and not to the source publications, which were not all consulted. Variety is not named for \val{high_no_variety} of the \val{high_n} higher-confidence contrasts, where its equality between treatments is inferred from the design. The maize classification of the \val{crop_rows} contrasts from Finkolo, Mali, is supported by a published analysis that treats Finkolo as a maize site \citep[Supplementary Section~S6.2]{kihara2016maize}. The \val{rwanda_n} contrasts from Rwandan trials of the OFRA programme were classed as conditional because, in \val{offset_trials} of the \val{rwanda_trials} trials, two sets of plots differ by a constant amount across at least half of the treatments. The origin of these offsets is unknown (Supplementary Section~S5).
+
+\subsection{Locations, programmes and weights}
+\label{sec:weights}
+
+Trials within the same cell of 0.01° in latitude and longitude, about 1~km, were considered one location. Each contrast received the weight
+\begin{equation}
+w_k=1/n_{l(k)},
+\label{eq:weight}
+\end{equation}
+where $n_{l(k)}$ is the number of contrasts at the location of contrast $k$, so that each location contributed equally to training and evaluation. Trial programmes were defined by the original research programme and not by the data file, since several files may hold trials of one programme. Each publication in a literature compilation formed its own programme. The concentration of the evidence was expressed as the effective number of programmes, $1/\sum_p s_p^2$, where $s_p$ is the share of the total weight held by programme $p$.
+
+\begin{table}[t]
+\caption{Characteristics of the matched nitrogen contrasts.}
+\label{tab:coverage}
+\small\input{tables/coverage.tex}
+\end{table}
+
+\subsection{Models}
+
+The reference was a quadratic response curve through the origin,
+\begin{equation}
+\hat{g}=\beta_1 N+\beta_2 N^2,
+\label{eq:curve}
+\end{equation}
+fitted by weighted least squares, where $N$ is the N rate in \kgha. It assigns the same response to every site and requires no local information.
+
+The primary model was a random forest \citep{breiman2001} with the rates of N, P and K, the use of manure, latitude, longitude, elevation, year of planting and an indicator of on-farm trials. It consisted of 200 trees with at least 10 contrasts per terminal node and half of the predictors considered at each split. Eight further models served as secondary comparisons: the mean gain; ridge regression and a random forest with nutrient inputs only; a random forest with nutrient inputs and coordinates; the N curve adjusted by the residuals of the ten nearest locations; gradient boosting with the predictors of the primary model; and a random forest and a ridge regression that also used soil pH, organic carbon and available P. Together with the primary model they form the nine alternatives to the curve. Model settings were carried over from version 2.0.0 and were not tuned to the present data. Missing predictor values were replaced by the training median and marked by an indicator, except in gradient boosting, which handles them directly. The models were fitted with scikit-learn \citep{pedregosa2011}; complete settings are given in Supplementary Section~S3. Rainfall was not available as a predictor, and a soil value was present for \val{soil_pct}\% of the contrasts.
+
+\subsection{Validation}
+
+Four validation designs were applied (Table~\ref{tab:designs}). Random cross-validation shows the error that would be reported if the structure of the data were ignored. The other designs represent transfer to a new area, a new country and a new research programme. In these three, all training contrasts within 50~km of a test location were also removed, and location weights were recalculated for each training set.
+
+\begin{table}[t]
+\caption{Cross-validation designs.}
+\label{tab:designs}
+\small
+\begin{tabularx}{\columnwidth}{@{}P{25mm}Lr@{}}\toprule
+Design & Withheld in each fold & Buffer \\ \midrule
+Random & Random tenth of contrasts & none \\
+Spatial block & Tenth of 1° map squares & 50~km \\
+Country & One country & 50~km \\
+Trial programme & One programme, all files & 50~km \\
+\bottomrule\end{tabularx}
+\end{table}
+
+Performance was measured by the reduction in location-weighted mean absolute error (MAE) relative to the N curve,
+\begin{equation}
+\Delta=\frac{\sum_k w_k\left(\left|g_k-\hat{g}_k^{\,\mathrm{curve}}\right|-\left|g_k-\hat{g}_k^{\,\mathrm{model}}\right|\right)}{\sum_k w_k},
+\label{eq:delta}
+\end{equation}
+so that positive values favour the model. Intervals of 95\% were obtained from 10,000 bootstrap samples of whole 1° map squares and, separately, of whole trial programmes. A model was considered better than the curve when both intervals lay above zero, worse when both lay below zero, and the comparison was otherwise inconclusive. The intervals are conditional on the fitted predictions and do not include the variation that refitting the models would add.
+
+The main analysis used all eligible contrasts and the primary model. Data rules, models, designs and decision criteria were specified in a protocol before the models were scored on these data, with knowledge of the results of version 2.0.0. Four amendments to the data rules followed the inspection of scores. None was based on model error, and all analyses were repeated after each (Supplementary Section~S2). Analyses added at that stage are identified as exploratory, as is the programme design restricted to higher-confidence contrasts, which rests on \val{high_programmes_word} programmes.
+
+\subsection{Sensitivity analyses}
+
+The comparison was repeated on higher-confidence contrasts alone; with training on all contrasts and evaluation on the higher-confidence class; without suspected duplicates; with probable duplicates retained; without the Rwandan trials; without the FAO programme; where the K rate was known; with yields as reported; with unstated moisture taken as dry matter; and with every source file linked to a withheld programme also withheld. These analyses assess the stability of the main result.
+
+\section{Results}
+
+\subsection{Characteristics of the contrasts}
+
+The \val{all_n} contrasts came from \val{all_places} locations, mostly in eastern and southern Africa (Fig.~\ref{fig:evidence}a), with planting years from \val{year_min} to \val{year_max} and N rates from \val{rate_min} to \val{rate_max}~\kgha. The evidence was concentrated in few programmes. The AfSIS diagnostic trials held \val{afsis_weight}\% of the location weight and the FAO Fertilizer Programme \val{fao_weight}\% (Fig.~\ref{fig:evidence}b), and the effective number of programmes was \val{all_effective}. Higher-confidence contrasts numbered \val{high_n}, with an effective number of programmes of \val{high_effective} (Table~\ref{tab:coverage}).
+
+Mean yield was \val{control_yield}~\kgha{} without N and \val{nitrogen_yield}~\kgha{} with N, a mean gain of \val{all_gain}~\kgha. The gain increased with the N rate, but the variation within each class of rate exceeded the differences between classes (Fig.~\ref{fig:response}). Between 91 and 120~\kgha{} of N, the middle half of the gains extended from \val{class120_q25} to \val{class120_q75}~\kgha. The curve fitted to all contrasts was almost linear, with a predicted gain of \val{per_kg_100}~kg of grain per kg of N at 100~\kgha. Yield was lower with N than without it in \val{all_negative} contrasts (\val{all_negative_pct}\%). At \val{tied_places} locations with several trials, a proportion of \val{tied} of the variation left by the curve was associated with the location.
+
+\begin{figure}[t]\centering
+\includegraphics{response.pdf}
+\caption{Yield gain from nitrogen by class of N rate (up to 30, 31--60, 61--90, 91--120 and above 120~\kgha), placed at the mean rate of each class. Quantiles give each location equal weight within a class; $n$, number of contrasts. The curve is Eq.~(\ref{eq:curve}) fitted to all contrasts.}
+\label{fig:response}
+\end{figure}
+
+\subsection{Predictive performance}
+
+\begin{figure}[t]\centering
+\includegraphics{main_result.pdf}
+\caption{Performance of the primary random forest relative to the N curve under four validation designs. Positive values favour the forest. Open symbol, exploratory.}
+\label{fig:main}
+\end{figure}
+
+\begin{table*}[t]
+\caption{Location-weighted mean absolute error of the N curve and of the primary random forest (RF), and its reduction with 95\% bootstrap intervals over map squares and trial programmes (\kgha).}
+\label{tab:main}
+\small\setlength{\tabcolsep}{5pt}\input{tables/main.tex}
+
+\vspace{2pt}{\footnotesize $^{*}$~Exploratory.}
+\end{table*}
+
+Under random cross-validation the primary forest had an MAE of \val{all_shuffled_mae}~\kgha{} against \val{all_shuffled_curve}~\kgha{} for the curve, a reduction of \val{all_shuffled_pct}\% with both intervals above zero (Table~\ref{tab:main}, Fig.~\ref{fig:main}). This advantage was not reproduced when structured parts of the data were withheld. The reduction was \val{all_area_red}~\kgha{} for spatial blocks, \val{all_country_red}~\kgha{} for countries and \val{all_programme_red}~\kgha{} for trial programmes. Each point estimate favoured the curve, but at least one interval included zero in every case. For trial programmes the interval over map squares lay below zero (\val{all_programme_sq}), whereas the interval over programmes did not exclude zero (\val{all_programme_pr}).
+
+Higher-confidence contrasts gave the same pattern with wider intervals. The reduction under random cross-validation was \val{high_shuffled_red}~\kgha{} and was inconclusive, since the interval over map squares included zero. The estimates for spatial blocks and countries were \val{high_area_red} and \val{high_country_red}~\kgha.
+
+Most of the difference between the forest and the curve on withheld programmes arose in the two largest ones. Of the \val{all_programme_red}~\kgha, the AfSIS trials contributed \val{afsis_part} and the FAO trials \val{fao_part}~\kgha.
+
+\subsection{Alternative models}
+
+None of the nine alternatives met the criterion for improvement over the curve in any design that withheld areas, countries or programmes (Table~\ref{tab:models}). Under random cross-validation, every model with coordinates or site variables met it, and the reduction increased as information identifying the site was added, from \val{rates_shuffled_red}~\kgha{} for the forest with nutrient inputs alone to \val{all_shuffled_red}~\kgha{} for the primary forest. On spatial blocks the order was reversed. The forest with nutrient inputs alone gave the most favourable estimate (\val{rates_area_red}~\kgha), with intervals of \val{rates_area_sq} and \val{rates_area_pr}. Adding soil variables did not improve the forest, and ridge regression with soil variables was worse than the curve on withheld countries and programmes. Gradient boosting was worse on withheld programmes.
+
+\begin{table*}[t]
+\caption{Reduction in mean absolute error relative to the N curve (\kgha) for all models, all eligible contrasts. Positive values favour the model.}
+\label{tab:models}
+\small\input{tables/models.tex}
+
+\vspace{2pt}{\footnotesize Nutrients: rates of N, P and K and use of manure. Site: coordinates, elevation, year and on-farm trial. $^{+}$~Better and $^{-}$~worse than the curve according to both 95\% intervals; other comparisons are inconclusive.}
+\end{table*}
+
+\subsection{Sensitivity analyses}
+
+All \val{main_new} comparisons between the primary forest and the curve on withheld areas, countries or programmes were inconclusive (Fig.~\ref{fig:sensitivity}). Point estimates ranged from \val{range_area}~\kgha{} for spatial blocks, \val{range_country}~\kgha{} for countries and \val{range_programme}~\kgha{} for trial programmes. The last design was the most sensitive to the composition of the data. Its estimate was \val{nofao_programme}~\kgha{} without the FAO programme and \val{k_programme}~\kgha{} where the K rate was known. The treatment of duplicates, the Rwandan trials and the moisture basis had smaller effects. Retaining the probable duplicates gave \val{copies_area}, \val{copies_country} and \val{copies_programme}~\kgha{} for the three designs.
+
+\begin{figure*}[t]\centering
+\includegraphics{sensitivity.pdf}
+\caption{Performance of the primary random forest relative to the N curve under alternative data selections and yield bases, with (a) spatial blocks, (b) countries and (c) trial programmes withheld. The last analysis applies to (c) only.}
+\label{fig:sensitivity}
+\end{figure*}
+
+\section{Discussion}
+
+\subsection{Transferability of the models}
+
+The advantage of the random forest over a simple response curve was confined to random cross-validation. This result agrees with the general finding that random partitions underestimate prediction error in data with spatial or hierarchical structure \citep{roberts2017,ploton2020}, and extends it to a quantity of direct agronomic use, the gain from N. The difference between designs also indicates what the models learned. Information identifying the site improved prediction when other observations from that site were available for training and did not when they were withheld, which is consistent with a model that interpolates between related trials.
+
+Several forms of dependence may contribute to this difference. Plots of the same field, location and season occur on both sides of a random split. Contrasts may also share a control: \val{crossed} of the \val{all_n} contrasts (\val{crossed_pct}\%) used a control that also served a contrast in another random fold, so that part of the same measurement entered training and evaluation. The reduction in MAE was \val{crossed_red}~\kgha{} for these contrasts and \val{uncrossed_red}~\kgha{} for the others. The two groups differ in other respects, and the comparison does not isolate the effect of shared controls. No control was shared across folds in the other three designs.
+
+The inconclusive outcomes do not establish that the forest and the curve perform equally. For spatial blocks, the intervals include both a moderate improvement and a moderate deterioration, each of the order of a tenth of the MAE of the curve. The results also do not imply that machine learning is unsuited to the problem, but only that the predictors and trials assembled here did not support a demonstrable improvement under transfer. Published models differ from ours in their data and predictors, and their performance cannot be inferred from this comparison. In the study of \citet{asamoah2024}, for example, a random forest explained most of the variation in yield under nested cross-validation within Ghana, with five outer folds for evaluation and ten inner folds for tuning, but grouping of the folds by location is not reported.
+
+\subsection{Agronomic interpretation}
+
+The absolute error is large for all models. An MAE near \val{all_area_curve}~\kgha{} on new areas, compared with a mean gain of \val{all_gain}~\kgha, implies that neither the curve nor the forest describes the response of an individual site with useful precision. Assigning the mean gain to every site gave an MAE only \val{mean_area_loss}~\kgha{} higher than that of the curve. The nutrient status of the field offers a plausible explanation. N increases yield where N is the limiting factor, and its effect diminishes where P, K, secondary nutrients or acidity restrict growth, or where the soil already supplies sufficient N. In the AfSIS diagnostic trials, N was the most limiting nutrient at most sites, but about a quarter of the fields responded to neither nutrients nor amendments \citep{kihara2016}. These non-responsive fields included both fertile soils with high yields and degraded soils with low yields. A model that observes only the applied rates and the position of the trial cannot distinguish the two situations, although they call for different management.
+
+The supply of N by the soil also changes with cropping history. On 23 farms in western Kenya, plots receiving P and K without N produced 60\% of the yield of fully fertilised plots in the first season and 25\% in the sixth \citep{njoroge2017}. The gain from the same N rate therefore depends on previous management, which trial compilations rarely record. Water adds a further interaction: in an ensemble of 25 crop models, the simulated effect of rainfall on yield depended on the N supply, partly through leaching \citep{falconnier2020}. Although these mechanisms were not tested here, they point to seasonal rainfall, soil tests before planting and cropping history as measurements that may be required for transfer. The small contribution of the soil variables in our data is weak evidence on this point, because they were available for only \val{soil_pct}\% of the contrasts. However, \citet{nziguheba2021} found that climate and topsoil variables did not explain the magnitude of the response in 41 on-farm trials, so an improvement from additional site data should not be assumed.
+
+The proportion of contrasts with a negative gain requires careful interpretation. A yield difference between two plots, or between two small groups of plots, contains the spatial variation of the field, and negative values are expected when the true gain is small. When plot error is separated from the response, true non-response to fertiliser in cereals appears to be rare, at 0 to 1\% of fields \citep{nziguheba2021}. The \val{all_negative_pct}\% of negative contrasts observed here is therefore not an estimate of the frequency with which N reduces yield. The same variation sets a lower limit, not estimated here, to the error that any model can achieve on these data.
+
+\subsection{Limitations}
+
+The main limitation is the small number of independent programmes. Two of them hold \val{top_two}\% of the weight. Bootstrap intervals based on so few effective groups are approximate and probably too narrow, and the conclusions apply to the trials examined rather than to African maize production as a whole. Western Africa is represented by few locations.
+
+Incomplete records are a second limitation. Grain moisture is unknown for \val{all_no_moisture}\% of the weight and the K rate for \val{all_no_potassium}\%, so that an unrecorded difference between treatments cannot be excluded for part of the conditional contrasts. The planting year is missing for \val{no_year_pct}\% of the contrasts. A total of \val{all_suspected} contrasts belong to suspected duplicates, although their exclusion did not alter any conclusion. The evidence for each contrast rests on plot records, dataset descriptions and processing notes, and not on a review of every source publication.
+
+The random and spatial block designs each used a single partition, and other partitions would give somewhat different values. The protocol was written with knowledge of the results of version 2.0.0, so the analysis was not blind. No independent dataset was available for external validation, and two of the studies cited above draw on programmes or regions represented in our data.
+
+\subsection{Implications for research and use}
+
+These results advise against choosing a model of N response on the basis of random cross-validation. A model intended for sites without trials should be evaluated on withheld areas and programmes, and its error should be reported beside that of a simple response curve. Compilations would support such evaluations better if they recorded grain moisture, variety, replicate, preceding crop, the rates of all nutrients and an identifier common to all copies of a trial. Until transfer is demonstrated, site-specific N recommendations derived from models of this type should be regarded as hypotheses for local testing.
+
+\section{Conclusions}
+
+A random forest using nutrient rates and site descriptors predicted the maize yield gain from N better than a quadratic response curve when contrasts were divided at random. No improvement was demonstrated when spatial blocks, countries or trial programmes were withheld, for this model or for eight alternatives, and the sensitivity analyses gave the same outcome. The intervals are wide, and equivalence of the methods has not been shown. Prediction errors were comparable in magnitude to the mean observed yield gain, which limits the practical value of either approach for individual fields. That consistent records of soil, rainfall and management across many independent programmes would improve transfer is a hypothesis for future research.
+
+\vspace{6pt}
+{\small\note{Version history.}This is version 2.1.0, dated 30 December 2026. It has not been peer reviewed. It presents the corrected analysis of a study first released on 24 December 2026 as version 2.0.0 \citep{bawa2026}. The data set and several statements of that version have been corrected, and its economic results are withdrawn. The changes are described in the accompanying Correction Notice.\par}
+
+{\small\note{Data and code availability.}The source data are available through Carob under the licences listed in Supplementary Table~S1. Carob distributes its current version only. The code, the matched contrasts, except those from two datasets with a non-commercial licence, and all result tables are archived with this version under doi:\doi{10.5281/zenodo.25602475}, which covers all versions. Version 2.0.0 remains available \citep{bawa2026}.\par}
+
+{\small\note{Author contributions.}S.~Bawa defined the question, scope and standards of the study, directed the work and is responsible for its content.\par}
+
+{\small\note{Funding.}This research received no external funding.\par}
+
+{\small\note{Competing interests.}The author declares no competing interests.\par}
+
+{\small\note{Ethics.}The study used published trial data and involved no experiments on people or animals.\par}
+
+{\small\note{Acknowledgements.}The analysis depends on the researchers, technicians and farmers who conducted the trials and on the contributors to Carob.\par}
+
+{\footnotesize\bibliographystyle{elsarticle-harv}\bibliography{references}}
+\end{document}

@@ -1,0 +1,97 @@
+﻿ds,country,trial_id,share,between_replicates,between_varieties,comparisons,not_verified_for_this,offset_found
+fg15tg2,Rwanda,2014B Ngoma_F1,1.0,1.0,1.0,16,True,True
+fg15tg2,Rwanda,2014B Ngoma_F2,1.0,1.0,1.0,16,True,True
+fg15tg2,Rwanda,2014B Nyagatare_F13,1.0,1.0,0.438,16,True,True
+fg15tg2,Rwanda,2014B Nyagatare_F14,1.0,1.0,1.0,32,True,True
+fg15tg2,Rwanda,2015 B Musanze_F17,1.0,1.0,0.938,16,True,True
+fg15tg2,Rwanda,2015A Bugesera_F18,1.0,,1.0,16,True,True
+fg15tg2,Rwanda,2015A Bugesera_F19,1.0,,1.0,8,True,True
+fg15tg2,Rwanda,2015A Bugesera_F20,1.0,1.0,1.0,16,True,True
+fg15tg2,Rwanda,2015A Bugesera_F21,1.0,,1.0,0,False,True
+fg15tg2,Rwanda,2015A Bugesera_F23,1.0,,1.0,0,False,True
+fg15tg2,Rwanda,2015A Burera_F7,1.0,0.938,1.0,16,True,True
+fg15tg2,Rwanda,2015A Huye_F10,1.0,,1.0,16,True,True
+fg15tg2,Rwanda,2015A Musanze_F4,1.0,1.0,0.938,16,True,True
+fg15tg2,Rwanda,2015A Ngoma_F24,1.0,,1.0,16,True,True
+fg15tg2,Rwanda,2015A Ngoma_F25,1.0,1.0,1.0,16,True,True
+fg15tg2,Rwanda,2015A Ngoma_F26,1.0,1.0,1.0,16,True,True
+fg15tg2,Rwanda,2015A Nyagatare_F27,1.0,1.0,1.0,16,True,True
+fg15tg2,Rwanda,2015A Burera_F5,0.938,0.125,0.938,16,True,True
+fg15tg2,Rwanda,2015A Burera_F6,0.938,,0.938,16,True,True
+fg15tg2,Rwanda,2015A Huye_F12,0.938,0.188,0.938,16,True,True
+fg15tg2,Rwanda,2015A Huye_F9,0.938,,0.938,16,True,True
+fg15tg2,Rwanda,2015A Musanze_F3,0.938,0.938,0.938,16,True,True
+fg15tg2,Rwanda,2015A Huye_F8,0.875,,0.875,16,True,True
+fg15tg2,Rwanda,2015A Huye_F11,0.5,,0.5,16,True,True
+TROYBD,Togo,Fofana et al -2004,0.429,0.429,,4,False,False
+fg15tg2,Zambia,ZM_Kasama_2014,0.375,0.25,0.375,16,False,False
+DLTQWR,Zimbabwe,65_Nqindi,0.333,0.333,,20,False,False
+6YPPQO,Tanzania,2013MAIZEYIELDDATAFORN-FERTILIZERTRIALS,0.333,0.333,,5,False,False
+RKUMXB,Ethiopia,Tolessa et al.2013,0.333,,0.333,50,False,False
+TROYBD,Togo,Fofana et al -2005,0.333,0.333,,4,False,False
+fg15tg2,Rwanda,2015 B Nyagatare_F16,0.25,0.25,0.188,16,True,False
+fg15tg2,Zambia,ZM_Msekera_2014,0.25,0.25,0.25,8,False,False
+fg15tg2,Zambia,ZM_Msekera_2015,0.25,0.25,0.25,16,False,False
+zenodo.19929127,Kenya,3,0.222,0.222,,1,False,False
+OTFXKE,Kenya,INM_siaya,0.222,0.222,,72,False,False
+OTFXKE,Kenya,INM_siaya,0.2,0.2,,72,False,False
+OTFXKE,Kenya,INM_siaya,0.2,0.2,,72,False,False
+OTFXKE,Kenya,INM_siaya,0.2,0.2,,72,False,False
+OTFXKE,Kenya,INM_siaya,0.2,0.2,,72,False,False
+OTFXKE,Kenya,INM_siaya,0.2,0.2,,72,False,False
+UNLRGC,Botswana,HEBRONBotswanaSOUTHERN REGIONHEBRON1971-722,0.2,0.2,,6,False,False
+fg15tg2,Rwanda,2015 B Ngoma_F15,0.188,0.188,0.125,16,True,False
+fg15tg2,Malawi,BDF15,0.188,0.188,,8,False,False
+fg15tg2,Malawi,BDFS15,0.188,0.188,,8,False,False
+fg15tg2,Malawi,SLS15,0.188,0.188,,8,False,False
+fg15tg2,Kenya,Kisii14,0.176,0.176,0.125,16,False,False
+DLTQWR,Kenya,"63_KALRO, Embu",0.167,0.167,,36,False,False
+DLTQWR,Kenya,"63_KALRO, Embu",0.167,0.167,,36,False,False
+DLTQWR,Kenya,"63_KALRO, Embu",0.167,0.167,,36,False,False
+DLTQWR,Zimbabwe,65_Nqindi,0.167,0.167,,20,False,False
+6YPPQO,Tanzania,2014MAIZEYIELDDATAFORN-FERTILIZERTRIALS,0.167,0.167,,5,False,False
+6YPPQO,Tanzania,MAIZE-PPINTERCROPPING;P-RATETRIAL,0.167,0.167,,0,False,False
+6YPPQO,Tanzania,MAIZEMONOCULTURE:P-RATETRIAL,0.167,0.167,,0,False,False
+fg15tg2,Zambia,ZM_Choma_2014,0.143,0.143,,4,False,False
+fg15tg2,Zambia,ZM_Choma_2015,0.143,0.143,,8,False,False
+fg15tg2,Tanzania,Uyole 16,0.125,0.125,,8,False,False
+fg15tg2,Zambia,ZM_Mt. Makulu_2014,0.125,0.125,0.125,8,False,False
+fg15tg2,Zambia,ZM_Mt. Makulu_2015,0.125,0.062,0.125,8,False,False
+4DDPFG,Tanzania,Moleti_2016,0.125,0.125,,12,False,False
+4DDPFG,Tanzania,Njoro_2016,0.125,0.125,,12,False,False
+6YPPQO,Tanzania,P-FERTILIZERINTERCROPPING(MAIZE+PIGEONPEA),0.125,0.125,,0,False,False
+6YPPQO,Tanzania,P-FERTILIZERINTERCROPPING(MAIZE+PP),0.125,0.125,,0,False,False
+6YPPQO,Tanzania,P-FERTILIZERPUREMAIZESTAND,0.125,0.125,,0,False,False
+6YPPQO,Tanzania,P-FERTILIZERPUREMAIZESTAND,0.125,0.125,,0,False,False
+RKUMXB,Ethiopia,Desta 2015,0.125,0.125,,9,False,False
+RKUMXB,Ethiopia,Yohannes 1989,0.125,0.125,,18,False,False
+zenodo.19929127,Kenya,1,0.111,0.111,,1,False,False
+zenodo.19929127,Kenya,2,0.111,0.111,,1,False,False
+6YPPQO,Tanzania,P-FERTILIZERINTERCROPPING(MAIZE+PIGEONPEA),0.111,0.111,,0,False,False
+6YPPQO,Tanzania,P-FERTILIZERMAIZEMONOCULTURE,0.111,0.111,,0,False,False
+DLTQWR,Cameroon,21_Bertoua,0.083,0.083,,24,False,False
+DLTQWR,Cameroon,21_Bertoua,0.083,0.083,,24,False,False
+fg15tg2,Zambia,ZM_Mt. Makulu_2013,0.071,0.071,,8,False,False
+fg15tg2,Kenya,Kandara14,0.067,0.067,,8,False,False
+fg15tg2,Tanzania,Ilonga 14,0.062,0.062,,8,False,False
+fg15tg2,Tanzania,Kwedizinga 15,0.062,0.062,,8,False,False
+fg15tg2,Tanzania,Kwedizinga 16,0.062,0.062,,8,False,False
+fg15tg2,Tanzania,Mavamizi 14,0.062,0.062,,8,False,False
+fg15tg2,Tanzania,Mlingano 14,0.062,0.062,,8,False,False
+fg15tg2,Tanzania,Selian 14,0.062,0.062,,8,False,False
+fg15tg2,Tanzania,Uyole 15,0.062,0.062,,8,False,False
+4DDPFG,Tanzania,Mlali_2016,0.062,0.062,,12,False,False
+fg15tg2,Kenya,Njoro14,0.059,0.059,0.059,16,False,False
+fg15tg2,Kenya,Eldoret14,0.056,0.056,0.056,16,False,False
+fg15tg2,Kenya,Kitale15,0.056,0.056,0.056,16,False,False
+fg15tg2,Tanzania,Dareda 15,0.048,0.048,,9,False,False
+fg15tg2,Tanzania,Dareda 16,0.048,0.048,,9,False,False
+fg15tg2,Tanzania,Ilonga 15,0.048,0.048,,9,False,False
+fg15tg2,Tanzania,Mlingano 15,0.048,0.048,,9,False,False
+fg15tg2,Tanzania,Muheza 15,0.048,0.048,,0,False,False
+fg15tg2,Kenya,Embu ATC15,0.045,0.045,0.045,18,False,False
+fg15tg2,Kenya,EmbuKPS15,0.043,0.043,0.043,18,False,False
+fg15tg2,Kenya,Kandara15SR,0.043,0.043,0.043,18,False,False
+fg15tg2,Kenya,Machakos,0.043,0.043,0.043,18,False,False
+fg15tg2,Tanzania,Selian 15,0.038,0.038,,10,False,False
+fg15tg2,Rwanda,2015A Bugesera_F22,0.0,,0.0,0,False,False

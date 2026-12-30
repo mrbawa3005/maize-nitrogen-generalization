@@ -1,0 +1,58 @@
+Frozen 2026-12-29T23:30Z, before any score on the corrected data
+c368500c0799cf25304125c77390eabacccfd80a4f704da57a557353ab82c788 *PROTOCOL.md
+914afeacf9909568e5ee0f7ac5b8bc31040b03d1d57f27a2266853045b711fd0 *code/extract.py
+c94f889245c00f76146691bd767444c8a7d7b48e6aaea34507b8215eebd546a5 *code/match.py
+7045e5adf4a608a32609e8bc678199905f46441b589a3e413ac25cb033ddf73d *code/models.py
+f922b9b5c80c6bbd3921c272b0550e3b4e2a66f93fb5e5b0e8efd0ccf5534cc0 *code/evaluate.py
+ddb1b20c036f7c7632ec7891d01375aabdadc19f84a313e309b454738cd6adce *evidence/programmes.csv
+f0aa9d0b5aee932a8ed00bbceb693ecbd0c09e91f4100790950337af0c520da9 *evidence/sources.csv
+0279ba30cd17683157eae5577d12cb81b449af0719a642a83462037d5702d9b7 *data/comparisons.pkl
+
+Amended 2026-12-29T23:33Z, before any score (PROTOCOL.md, amendment 1)
+862b26768e2631672ea7ca97b89fa13e450cc56cbf4198bb66b212b89888fef6 *PROTOCOL.md
+00053283f8387cff4ba93eb1dc9810d77c9001a980e0214e847d05bc52b95c20 *code/models.py
+
+Amended 2026-12-29T23:38Z, before any score (PROTOCOL.md, amendment 2)
+e9eb34176e056b404c0c81ad8076ae519d0b79aece83584d429f32e60e8545cc *PROTOCOL.md
+e5012d50f25d9781068430664c6e7d580456c21fe97790ca98a10c356be95e6c *code/evaluate.py
+
+After scoring, code/evaluate.py changed only in the name of its output file (metrics.csv instead of metrics_all.csv).
+
+Amended 2026-12-30T00:00Z, AFTER the first scores and before the second (PROTOCOL.md, amendment 3)
+3341cdfa556218400a01d9d6891c1c441edf0c4dd59c8f3e5a19c9eb7e6d9b35 *PROTOCOL.md
+2e99d798318d68cd419e5541837982e614fcb5aea6febb5f178a422cd0b4ca48 *code/match.py
+5fef04ddf35b7f0460d45e5658c93d72599db85a57729e7f11427863c1839f4d *data/comparisons.pkl
+
+Amended 2026-12-30T00:12Z, AFTER the second scores and before the third (PROTOCOL.md, amendment 4)
+03863ee174ab009ea24e73c289af2b58c8c0567a7cf2e4521601712b5f6dbe98 *PROTOCOL.md
+6f21754b32acc9b6f2796b40301f83f215d0e9a1d598f02bcd3cdcff37ac7c37 *code/match.py
+ec47e0981e1bc7a880bf8728399a8076f54d730b67027d50ac50bdffae08bfb5 *code/evaluate.py
+7b89005c91b816982698b13781abca1e82c3cb625fb734d23192eacf5742a9bc *data/comparisons.pkl
+
+Amended 2026-12-30T09:08Z, AFTER the third scores and before the fourth (PROTOCOL.md, amendment 5)
+cac350dbd2da476b4bf8588dc2611c36d8c5fcdd287a2c2148806ef0d7f40ff6 *PROTOCOL.md
+4655655572c0c9001825abed65f99de1344e3cc9edfacd7508f7d2860a8fcfa8 *code/match.py
+d9f5a1868a60cc73ec78f2122cef3c2108a8503325b9c7dab4b9a063b3018fce *code/evaluate.py
+c25bbbee4e8eb6fa171ef515a9f5719d9a5f98a5ac4fd8cc03c0a8d735ae7691 *data/comparisons.pkl
+
+In code/evaluate.py, amendment 5 only adds an error for an unknown analysis name.
+
+Amended 2026-12-30T11:54Z, AFTER the fourth scores and before the fifth (PROTOCOL.md, amendment 6)
+eb1ff10accc573462f0b7e6c46edd72c4d2e590cac674aa5980a411227ad980e *PROTOCOL.md
+a51572167d2f134fe2adb2bb7111d3b04432e07e596498a2f8ea8b63af82c83a *code/match.py
+f59f61d094e93ba0d6d0325f1915152de31af8feb3e56b1b527f0d465208f608 *code/evaluate.py
+c6112708e0b8a47dc39b324883adbd25678cd0341aaf9d354d66dcabf3949e71 *data/comparisons.pkl
+363d95e74a353ee7eac89a4fdf1fc1cd62365b9ebb03090fb9f356e1c3dca557 *data/all_comparisons.pkl
+
+2026-12-30T12:09Z, AFTER the fifth scores. One sentence of amendment 6 was made more exact. No rule, code or data changed
+e14171201aa0617cae90a5e3dbff7e3b12aadddd4be776f6222743e48bb7cd39 *PROTOCOL.md
+a51572167d2f134fe2adb2bb7111d3b04432e07e596498a2f8ea8b63af82c83a *code/match.py
+f59f61d094e93ba0d6d0325f1915152de31af8feb3e56b1b527f0d465208f608 *code/evaluate.py
+c6112708e0b8a47dc39b324883adbd25678cd0341aaf9d354d66dcabf3949e71 *data/comparisons.pkl
+363d95e74a353ee7eac89a4fdf1fc1cd62365b9ebb03090fb9f356e1c3dca557 *data/all_comparisons.pkl
+
+2026-12-30T13:14Z, AFTER the fifth scores. Two phrases in amendments 5 and 6 reworded. No rule, code or data changed
+573cf973d85595782e0947be7a9cddebf2f5f5887dc9fe3cb8c588bffcf72440 *PROTOCOL.md
+
+2026-12-30T13:38Z, AFTER the fifth scores. The amendments were shortened for publication. No rule, code of the analysis or data changed
+f87ffeaae5cef5363ebf12d376b00bfcb339840cecfbad3f5d6409a65c3f53c6 *PROTOCOL.md

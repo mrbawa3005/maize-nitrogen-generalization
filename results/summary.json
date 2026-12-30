@@ -1,18 +1,15 @@
 {
-  "comparisons": 5519,
-  "places": 407,
-  "datasets": 24,
-  "countries": 12,
-  "mean_gain_by_place": 1122.9739068052586,
-  "mean_gain_by_row": 1191.7788766128522,
-  "gain_per_kg_n": 13.696243338705385,
+  "comparisons": 5275,
+  "places": 364,
+  "mean_gain_by_place": 1201.7,
+  "mean_gain_by_place_yields_as_reported": 1128.7,
+  "mean_gain_by_row": 1252.7,
+  "negative_gains": 725,
   "zero_yield_rows": 55,
-  "negative_gains": 779,
-  "planting_year_missing_share": 0.2739626743975358,
-  "first_planting_year": 1969.0,
-  "last_planting_year": 2023.0,
+  "planting_year_missing_share": 0.2652,
+  "any_soil_value_share": 0.2296,
   "repeatability": {
-    "places": 258,
-    "share": 0.4986463306014698
+    "places": 196,
+    "share": 0.3711
   }
 }

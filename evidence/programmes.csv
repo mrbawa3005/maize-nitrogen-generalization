@@ -1,0 +1,24 @@
+pattern,programme,evidence
+^(AfSIS |C6DIIC),AfSIS diagnostic trials,Carob notes for C6DIIC: one project in five countries
+^GXUNAZ\|AfSIS_DT,AfSIS diagnostic trials,Column Dataset of the source file
+^GXUNAZ\|Kihara_Wkenya,CIAT western Kenya,Column Dataset of the source file
+^OTFXKE\|(CT1_Data_Siaya|INM_siaya),CIAT western Kenya,Column Study_Source; long-term trials at Madeya
+^OTFXKE\|SOM_mbu,IITA/ETH long-term trials,Same site and harvest dates and treatments as be9y-xh75
+^OTFXKE\|,CIAT western Kenya,Other rows of the compilation
+^be9y,IITA/ETH long-term trials,doi:10.1016/j.fcr.2022.108788
+^fg15tg2,OFRA,Project field of the source record
+^UNLRGC,FAO Fertilizer Programme,File Kihara et al.2015_FAO_Data.xlsx
+^(4DDPFG|6YPPQO),Africa RISING Kongwa,Project field of the source record
+^IJOA5J,Maize-cowpea farms Zimbabwe,Own experiment and publication; shares institutions with GKONUQ
+^GKONUQ,Rainfall and mulch trial Zimbabwe,Own experiment and publication; shares institutions with IJOA5J
+^zenodo,PyMiCCS Siaya,Project field of the source record
+^RKUMXB\|Debelle,Debelle et al. 2011 review,Reference field
+^RKUMXB\|Desta 2015,Desta 2015 Aykel,Reference field
+^8AJQJJ\|.*Ethiopia,Desta 2015 Aykel,Same rates and yields as Desta 2015 in RKUMXB
+^8AJQJJ\|.*Malawi,Malawi sulphur trials,Eight sites with one design; paper not named in the archive
+^8AJQJJ\|,Other micronutrient papers,Not used
+^DLTQWR\|21_Bertoua,Bertoua 1981-82,Trial number and site
+^TROYBD\|Nguu,Bertoua 1981-82,Same yields as 21_Bertoua in DLTQWR
+^(j3tx95xhc|djh9w0w4m)\|Pasley,Pasley et al. 2019,Reference field
+^w6w2-6p25_d\|Breure,Pasley et al. 2019,Same sites and rates
+^(j3tx95xhc|djh9w0w4m)\|Negash,Negash et al. 2021,Reference field

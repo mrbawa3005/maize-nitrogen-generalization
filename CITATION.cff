@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below and cite the original datasets in DATA_SOURCES.csv."
+message: "If you use this work, please cite it as below and cite the original datasets in registers/sources.csv."
 type: software
-title: "Can a model predict how much maize nitrogen will add on a farm it has never seen?"
-version: "2.0.0"
-doi: 10.5281/zenodo.25602476
-date-released: "2026-12-24"
+title: "Assessing the transferability of maize yield response models to nitrogen fertilisation across African field trials"
+version: "2.1.0"
+doi: 10.5281/zenodo.25602475
+date-released: "2026-12-30"
 authors:
   - family-names: Bawa
     given-names: Suhuyine
@@ -12,12 +12,14 @@ license: MIT
 repository-code: "https://github.com/mrbawa3005/maize-nitrogen-generalization"
 keywords:
   - maize
-  - nitrogen response
+  - nitrogen
+  - yield response
   - sub-Saharan Africa
   - random forest
   - spatial cross-validation
-  - generalisation
+  - model transferability
 abstract: >-
-  Matched nitrogen comparisons from open maize trials in 13 African countries, used to test whether a
-  random forest predicts yield response to nitrogen better than a simple curve. The forest had 19% lower
-  error on shuffled data and no advantage on new areas, countries or trial programmes.
+  Matched nitrogen comparisons from open maize trials in 12 African countries, used to test whether
+  machine learning models predict the yield gain from nitrogen better than a quadratic response curve.
+  A random forest had 15% lower error under random cross-validation. No improvement was demonstrated
+  on withheld areas, countries or trial programmes. Corrects version 2.0.0.

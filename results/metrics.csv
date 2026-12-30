@@ -1,54 +1,217 @@
-scheme,model,mae,r2,mae_reduction,square_low,square_high,dataset_low,dataset_high
-shuffled,mean gain,1053.254,-0.001,-36.954,-92.659,13.374,-106.801,47.278
-shuffled,N curve (simple rule),1016.3,0.056,0.0,0.0,0.0,0.0,0.0
-shuffled,"ridge: N,P,K,manure",994.145,0.082,22.155,-22.386,70.278,-26.021,87.137
-shuffled,"forest: N,P,K,manure",938.741,0.157,77.56,31.251,136.122,32.926,186.521
-shuffled,forest: + coordinates only,808.544,0.335,207.756,118.462,324.564,127.37,366.872
-shuffled,nearest places,874.498,0.251,141.802,47.101,266.623,60.001,278.908
-shuffled,forest: + location,824.671,0.306,191.629,95.307,316.692,113.998,354.263
-shuffled,boosting: + location,822.564,0.311,193.736,106.76,306.372,116.764,365.575
-shuffled,forest: + location + soil,814.169,0.314,202.131,109.502,322.626,125.097,371.384
-shuffled,ridge: + location + soil,942.466,0.157,73.834,13.332,143.742,19.114,180.57
-shuffled,forest: + own zero-N yield,775.716,0.391,240.584,149.191,356.691,158.886,395.694
-shuffled,"ridge: N,P,K + own zero-N yield",1002.317,0.103,13.983,-37.885,62.966,-39.03,79.369
-area,mean gain,1070.995,-0.03,-26.335,-87.546,30.694,-98.088,62.736
-area,N curve (simple rule),1044.66,0.014,0.0,0.0,0.0,0.0,0.0
-area,"ridge: N,P,K,manure",1067.244,-0.029,-22.584,-76.901,20.218,-105.444,15.796
-area,"forest: N,P,K,manure",1043.83,0.007,0.829,-46.586,51.993,-74.776,54.752
-area,forest: + coordinates only,1067.983,-0.043,-23.323,-141.486,94.172,-111.911,80.441
-area,nearest places,1162.835,-0.208,-118.175,-364.363,72.065,-284.703,20.0
-area,forest: + location,1063.999,-0.031,-19.339,-153.796,103.767,-124.929,96.547
-area,boosting: + location,1128.104,-0.181,-83.445,-329.41,98.169,-275.996,86.405
-area,forest: + location + soil,1084.34,-0.043,-39.68,-178.414,87.644,-189.749,98.608
-area,ridge: + location + soil,1080.936,-0.073,-36.276,-96.02,33.922,-139.299,51.359
-area,forest: + own zero-N yield,1068.159,-0.024,-23.499,-188.296,123.7,-147.872,92.711
-area,"ridge: N,P,K + own zero-N yield",1077.915,-0.014,-33.255,-97.883,24.989,-127.301,15.879
-country,mean gain,1059.137,-0.012,-40.188,-106.364,21.33,-122.481,58.112
-country,N curve (simple rule),1018.949,0.049,0.0,0.0,0.0,0.0,0.0
-country,"ridge: N,P,K,manure",1037.665,0.008,-18.716,-89.136,42.318,-101.507,49.425
-country,"forest: N,P,K,manure",1041.072,0.017,-22.123,-77.833,27.787,-92.187,51.1
-country,forest: + coordinates only,1033.177,0.057,-14.228,-83.938,56.569,-76.512,75.4
-country,nearest places,1146.883,-0.111,-127.933,-304.114,12.598,-241.36,-20.616
-country,forest: + location,1044.714,0.057,-25.765,-87.011,35.677,-71.625,53.783
-country,boosting: + location,1114.583,-0.021,-95.634,-190.62,-7.795,-197.739,40.924
-country,forest: + location + soil,1078.116,0.003,-59.167,-111.397,-7.755,-138.87,21.859
-country,ridge: + location + soil,1104.865,-0.113,-85.916,-171.93,6.165,-223.07,-19.032
-country,forest: + own zero-N yield,1074.794,0.039,-55.845,-167.639,48.197,-127.147,28.042
-country,"ridge: N,P,K + own zero-N yield",1053.943,0.023,-34.994,-111.505,22.177,-125.916,49.647
-programme,mean gain,1078.663,-0.033,-14.705,-94.439,61.686,-111.293,94.99
-programme,N curve (simple rule),1063.958,-0.0,0.0,0.0,0.0,0.0,0.0
-programme,"ridge: N,P,K,manure",1202.732,-0.175,-138.774,-251.385,-46.444,-319.833,54.163
-programme,"forest: N,P,K,manure",1104.502,-0.087,-40.544,-124.377,32.694,-170.78,59.548
-programme,forest: + coordinates only,1198.83,-0.215,-134.872,-269.859,-5.07,-254.815,24.682
-programme,nearest places,1316.671,-0.388,-252.713,-481.175,-56.838,-401.126,-24.386
-programme,forest: + location,1232.684,-0.254,-168.726,-315.021,-28.78,-285.345,1.334
-programme,boosting: + location,1470.252,-0.746,-406.293,-639.153,-183.755,-709.55,-81.784
-programme,forest: + location + soil,1219.201,-0.23,-155.243,-296.656,-12.847,-300.776,23.091
-programme,ridge: + location + soil,1731.065,-2.648,-667.106,-987.463,-449.756,-1996.543,-79.799
-programme,forest: + own zero-N yield,1215.794,-0.203,-151.836,-303.917,-13.046,-255.145,4.291
-programme,"ridge: N,P,K + own zero-N yield",1193.729,-0.148,-129.771,-235.194,-45.222,-284.66,43.31
-programme,tuned blend,1173.851,-0.15,-109.893,-179.2,-45.528,-216.15,36.939
-"programme, trimmed training",N curve (simple rule),1056.607,0.003,0.0,0.0,0.0,0.0,0.0
-"programme, trimmed training",forest: + location,1229.919,-0.237,-173.312,-309.675,-37.892,-261.59,-16.498
-"programme, no zero yields",N curve (simple rule),1063.862,-0.0,0.0,0.0,0.0,0.0,0.0
-"programme, no zero yields",forest: + location,1218.614,-0.233,-154.752,-292.016,-21.614,-271.923,8.206
+analysis,scheme,model,comparisons,places,squares,programmes,effective_programmes,mae,curve_mae,reduction,square_low,square_high,programme_low,programme_high,verdict
+eligible,area,mean gain,5275,364,79,33,3.213,1126.94,1081.963,-44.977,-101.532,6.022,-146.25,40.064,inconclusive
+eligible,area,N curve (simple rule),5275,364,79,33,3.213,1081.963,1081.963,0.0,0.0,0.0,0.0,0.0,reference
+eligible,area,"ridge: N,P,K,manure",5275,364,79,33,3.213,1074.583,1081.963,7.381,-23.729,36.019,-56.702,73.583,inconclusive
+eligible,area,"forest: N,P,K,manure",5275,364,79,33,3.213,1068.639,1081.963,13.324,-16.539,45.879,-41.556,98.057,inconclusive
+eligible,area,forest: + coordinates only,5275,364,79,33,3.213,1108.476,1081.963,-26.513,-132.973,72.011,-85.759,119.656,inconclusive
+eligible,area,nearest places,5275,364,79,33,3.213,1196.496,1081.963,-114.533,-278.285,29.426,-219.586,47.992,inconclusive
+eligible,area,forest: + location,5275,364,79,33,3.213,1132.988,1081.963,-51.024,-146.709,38.985,-128.861,110.9,inconclusive
+eligible,area,boosting: + location,5275,364,79,33,3.213,1162.217,1081.963,-80.254,-176.392,14.791,-187.801,95.007,inconclusive
+eligible,area,forest: + location + soil,5275,364,79,33,3.213,1150.777,1081.963,-68.814,-143.643,21.072,-156.055,85.142,inconclusive
+eligible,area,ridge: + location + soil,5275,364,79,33,3.213,1175.234,1081.963,-93.27,-170.937,-21.941,-188.725,22.126,inconclusive
+verified,area,mean gain,1888,181,23,6,1.313,1328.797,1329.782,0.985,-12.772,10.347,-66.806,87.184,inconclusive
+verified,area,N curve (simple rule),1888,181,23,6,1.313,1329.782,1329.782,0.0,0.0,0.0,0.0,0.0,reference
+verified,area,"ridge: N,P,K,manure",1888,181,23,6,1.313,1333.672,1329.782,-3.891,-38.502,21.209,-174.659,13.301,inconclusive
+verified,area,"forest: N,P,K,manure",1888,181,23,6,1.313,1334.024,1329.782,-4.243,-28.448,11.463,-138.14,8.02,inconclusive
+verified,area,forest: + coordinates only,1888,181,23,6,1.313,1435.679,1329.782,-105.897,-298.575,95.017,-121.95,105.145,inconclusive
+verified,area,nearest places,1888,181,23,6,1.313,1620.913,1329.782,-291.131,-606.741,11.685,-324.673,-36.991,inconclusive
+verified,area,forest: + location,1888,181,23,6,1.313,1425.89,1329.782,-96.108,-288.326,105.65,-137.269,103.397,inconclusive
+verified,area,boosting: + location,1888,181,23,6,1.313,1729.242,1329.782,-399.461,-680.965,-92.037,-453.002,38.339,inconclusive
+verified,area,forest: + location + soil,1888,181,23,6,1.313,1408.07,1329.782,-78.288,-239.996,89.187,-160.693,99.089,inconclusive
+verified,area,ridge: + location + soil,1888,181,23,6,1.313,1903.219,1329.782,-573.437,-1019.165,-299.616,-892.324,-163.119,worse
+eligible,country,mean gain,5275,364,79,33,3.213,1128.908,1068.4,-60.507,-126.037,-1.152,-178.893,40.151,inconclusive
+eligible,country,N curve (simple rule),5275,364,79,33,3.213,1068.4,1068.4,0.0,0.0,0.0,0.0,0.0,reference
+eligible,country,"ridge: N,P,K,manure",5275,364,79,33,3.213,1065.143,1068.4,3.257,-26.97,28.385,-71.84,47.07,inconclusive
+eligible,country,"forest: N,P,K,manure",5275,364,79,33,3.213,1108.1,1068.4,-39.7,-83.705,-4.212,-127.638,46.491,inconclusive
+eligible,country,forest: + coordinates only,5275,364,79,33,3.213,1098.004,1068.4,-29.604,-92.372,34.675,-55.558,102.581,inconclusive
+eligible,country,nearest places,5275,364,79,33,3.213,1167.381,1068.4,-98.981,-216.252,4.904,-158.764,69.945,inconclusive
+eligible,country,forest: + location,5275,364,79,33,3.213,1118.465,1068.4,-50.064,-105.191,13.34,-93.644,117.797,inconclusive
+eligible,country,boosting: + location,5275,364,79,33,3.213,1159.231,1068.4,-90.831,-176.88,-11.482,-131.889,79.859,inconclusive
+eligible,country,forest: + location + soil,5275,364,79,33,3.213,1122.462,1068.4,-54.062,-105.668,-2.505,-110.176,77.632,inconclusive
+eligible,country,ridge: + location + soil,5275,364,79,33,3.213,1179.548,1068.4,-111.148,-193.338,-29.758,-224.184,-32.783,worse
+verified,country,mean gain,1888,181,23,6,1.313,1292.31,1294.71,2.4,-11.098,11.602,-62.282,102.054,inconclusive
+verified,country,N curve (simple rule),1888,181,23,6,1.313,1294.71,1294.71,0.0,0.0,0.0,0.0,0.0,reference
+verified,country,"ridge: N,P,K,manure",1888,181,23,6,1.313,1315.26,1294.71,-20.549,-66.367,3.375,-516.124,-0.825,inconclusive
+verified,country,"forest: N,P,K,manure",1888,181,23,6,1.313,1301.64,1294.71,-6.929,-25.658,2.72,-158.79,3.304,inconclusive
+verified,country,forest: + coordinates only,1888,181,23,6,1.313,1370.263,1294.71,-75.552,-221.304,85.367,-92.026,130.433,inconclusive
+verified,country,nearest places,1888,181,23,6,1.313,1467.377,1294.71,-172.666,-401.52,67.904,-200.061,125.469,inconclusive
+verified,country,forest: + location,1888,181,23,6,1.313,1382.245,1294.71,-87.534,-218.864,69.804,-110.396,111.391,inconclusive
+verified,country,boosting: + location,1888,181,23,6,1.313,1447.144,1294.71,-152.434,-381.756,53.652,-176.888,91.714,inconclusive
+verified,country,forest: + location + soil,1888,181,23,6,1.313,1333.187,1294.71,-38.476,-117.962,67.415,-109.621,83.462,inconclusive
+verified,country,ridge: + location + soil,1888,181,23,6,1.313,1765.405,1294.71,-470.694,-890.652,-219.591,-1179.151,-245.413,worse
+eligible,programme,mean gain,5275,364,79,33,3.213,1146.919,1113.223,-33.696,-108.81,38.889,-143.973,59.28,inconclusive
+eligible,programme,N curve (simple rule),5275,364,79,33,3.213,1113.223,1113.223,0.0,0.0,0.0,0.0,0.0,reference
+eligible,programme,"ridge: N,P,K,manure",5275,364,79,33,3.213,1203.765,1113.223,-90.542,-180.272,-16.237,-279.072,68.646,inconclusive
+eligible,programme,"forest: N,P,K,manure",5275,364,79,33,3.213,1154.422,1113.223,-41.199,-81.644,-9.17,-121.511,21.354,inconclusive
+eligible,programme,forest: + coordinates only,5275,364,79,33,3.213,1183.239,1113.223,-70.017,-154.882,17.883,-96.522,76.529,inconclusive
+eligible,programme,nearest places,5275,364,79,33,3.213,1356.203,1113.223,-242.98,-390.058,-97.506,-380.644,20.291,inconclusive
+eligible,programme,forest: + location,5275,364,79,33,3.213,1230.821,1113.223,-117.598,-210.96,-19.375,-216.064,20.036,inconclusive
+eligible,programme,boosting: + location,5275,364,79,33,3.213,1372.243,1113.223,-259.02,-393.084,-124.191,-366.459,-14.988,worse
+eligible,programme,forest: + location + soil,5275,364,79,33,3.213,1258.974,1113.223,-145.751,-264.074,-27.011,-287.811,1.542,inconclusive
+eligible,programme,ridge: + location + soil,5275,364,79,33,3.213,1894.489,1113.223,-781.266,-1175.754,-504.662,-2717.427,-146.129,worse
+verified,programme,mean gain,1888,181,23,6,1.313,1288.068,1317.34,29.272,-23.576,76.437,-50.748,102.482,inconclusive
+verified,programme,N curve (simple rule),1888,181,23,6,1.313,1317.34,1317.34,0.0,0.0,0.0,0.0,0.0,reference
+verified,programme,"ridge: N,P,K,manure",1888,181,23,6,1.313,1311.214,1317.34,6.126,-82.432,77.976,-549.811,39.5,inconclusive
+verified,programme,"forest: N,P,K,manure",1888,181,23,6,1.313,1286.047,1317.34,31.293,-66.736,117.704,-172.845,48.139,inconclusive
+verified,programme,forest: + coordinates only,1888,181,23,6,1.313,1401.733,1317.34,-84.393,-256.592,108.322,-101.279,84.917,inconclusive
+verified,programme,nearest places,1888,181,23,6,1.313,1366.967,1317.34,-49.627,-179.889,85.553,-83.26,-9.84,inconclusive
+verified,programme,forest: + location,1888,181,23,6,1.313,1346.646,1317.34,-29.306,-178.524,123.278,-70.987,84.787,inconclusive
+verified,programme,boosting: + location,1888,181,23,6,1.313,1420.78,1317.34,-103.441,-282.404,77.864,-153.53,-4.775,inconclusive
+verified,programme,forest: + location + soil,1888,181,23,6,1.313,1426.234,1317.34,-108.895,-282.76,84.658,-159.107,51.719,inconclusive
+verified,programme,ridge: + location + soil,1888,181,23,6,1.313,2156.458,1317.34,-839.118,-1973.061,-180.639,-1555.493,-757.648,worse
+eligible,shuffled,mean gain,5275,364,79,33,3.213,1117.79,1070.4,-47.39,-98.997,-0.942,-141.635,32.943,inconclusive
+eligible,shuffled,N curve (simple rule),5275,364,79,33,3.213,1070.4,1070.4,0.0,0.0,0.0,0.0,0.0,reference
+eligible,shuffled,"ridge: N,P,K,manure",5275,364,79,33,3.213,1035.988,1070.4,34.412,5.016,63.669,-19.804,127.463,inconclusive
+eligible,shuffled,"forest: N,P,K,manure",5275,364,79,33,3.213,996.935,1070.4,73.465,39.188,116.425,30.496,284.108,better
+eligible,shuffled,forest: + coordinates only,5275,364,79,33,3.213,942.232,1070.4,128.168,64.006,205.635,70.996,438.426,better
+eligible,shuffled,nearest places,5275,364,79,33,3.213,989.223,1070.4,81.177,27.486,148.189,45.118,276.404,better
+eligible,shuffled,forest: + location,5275,364,79,33,3.213,913.731,1070.4,156.67,89.089,237.284,106.139,459.181,better
+eligible,shuffled,boosting: + location,5275,364,79,33,3.213,909.495,1070.4,160.905,99.321,235.282,108.951,482.036,better
+eligible,shuffled,forest: + location + soil,5275,364,79,33,3.213,915.124,1070.4,155.276,91.371,233.372,104.228,462.471,better
+eligible,shuffled,ridge: + location + soil,5275,364,79,33,3.213,1006.28,1070.4,64.12,17.893,115.47,19.105,227.612,better
+verified,shuffled,mean gain,1888,181,23,6,1.313,1293.146,1294.045,0.898,-11.852,10.07,-56.39,90.567,inconclusive
+verified,shuffled,N curve (simple rule),1888,181,23,6,1.313,1294.045,1294.045,0.0,0.0,0.0,0.0,0.0,reference
+verified,shuffled,"ridge: N,P,K,manure",1888,181,23,6,1.313,1276.443,1294.045,17.601,-14.183,48.649,-87.883,112.234,inconclusive
+verified,shuffled,"forest: N,P,K,manure",1888,181,23,6,1.313,1273.171,1294.045,20.874,-3.868,47.106,-29.367,122.456,inconclusive
+verified,shuffled,forest: + coordinates only,1888,181,23,6,1.313,1239.342,1294.045,54.702,-22.498,152.236,41.559,283.684,inconclusive
+verified,shuffled,nearest places,1888,181,23,6,1.313,1242.562,1294.045,51.483,-19.616,150.152,36.172,139.532,inconclusive
+verified,shuffled,forest: + location,1888,181,23,6,1.313,1203.13,1294.045,90.915,-20.37,205.574,82.353,285.512,inconclusive
+verified,shuffled,boosting: + location,1888,181,23,6,1.313,1252.739,1294.045,41.306,-58.716,158.744,21.356,311.98,inconclusive
+verified,shuffled,forest: + location + soil,1888,181,23,6,1.313,1220.672,1294.045,73.372,-38.056,193.317,61.899,285.98,inconclusive
+verified,shuffled,ridge: + location + soil,1888,181,23,6,1.313,1270.943,1294.045,23.102,-43.321,86.783,6.045,263.02,inconclusive
+no suspected copies,area,N curve (simple rule),5034,359,77,33,3.185,1088.526,1088.526,0.0,0.0,0.0,0.0,0.0,reference
+no suspected copies,area,"forest: N,P,K,manure",5034,359,77,33,3.185,1080.622,1088.526,7.904,-23.566,42.106,-46.1,104.272,inconclusive
+no suspected copies,area,forest: + location,5034,359,77,33,3.185,1133.453,1088.526,-44.927,-148.814,65.259,-137.877,181.663,inconclusive
+moisture as reported,area,N curve (simple rule),5275,364,79,33,3.213,1015.159,1015.159,0.0,0.0,0.0,0.0,0.0,reference
+moisture as reported,area,"forest: N,P,K,manure",5275,364,79,33,3.213,995.089,1015.159,20.07,-14.429,55.969,-33.623,116.713,inconclusive
+moisture as reported,area,forest: + location,5275,364,79,33,3.213,1059.043,1015.159,-43.884,-136.129,46.187,-109.064,130.874,inconclusive
+unstated moisture taken as dry,area,N curve (simple rule),5275,364,79,33,3.213,1158.914,1158.914,0.0,0.0,0.0,0.0,0.0,reference
+unstated moisture taken as dry,area,"forest: N,P,K,manure",5275,364,79,33,3.213,1135.611,1158.914,23.303,-15.961,64.261,-37.757,134.809,inconclusive
+unstated moisture taken as dry,area,forest: + location,5275,364,79,33,3.213,1204.613,1158.914,-45.699,-145.664,53.943,-117.149,154.791,inconclusive
+potassium known,area,N curve (simple rule),3381,307,57,24,2.831,1059.288,1059.288,0.0,0.0,0.0,0.0,0.0,reference
+potassium known,area,"forest: N,P,K,manure",3381,307,57,24,2.831,1062.759,1059.288,-3.471,-25.363,21.344,-80.577,38.829,inconclusive
+potassium known,area,forest: + location,3381,307,57,24,2.831,1095.09,1059.288,-35.802,-169.455,93.763,-89.98,120.199,inconclusive
+without FAO,area,N curve (simple rule),2979,240,54,32,2.233,1254.685,1254.685,0.0,0.0,0.0,0.0,0.0,reference
+without FAO,area,"forest: N,P,K,manure",2979,240,54,32,2.233,1220.199,1254.685,34.486,-25.751,101.292,-96.303,201.129,inconclusive
+without FAO,area,forest: + location,2979,240,54,32,2.233,1255.335,1254.685,-0.65,-153.208,161.09,-60.631,285.051,inconclusive
+without calculated replicates,area,N curve (simple rule),4883,358,75,33,3.127,1072.019,1072.019,0.0,0.0,0.0,0.0,0.0,reference
+without calculated replicates,area,"forest: N,P,K,manure",4883,358,75,33,3.127,1050.129,1072.019,21.89,-12.835,61.747,-31.203,164.477,inconclusive
+without calculated replicates,area,forest: + location,4883,358,75,33,3.127,1119.047,1072.019,-47.028,-148.592,65.401,-150.577,247.316,inconclusive
+programme and file held out,area,N curve (simple rule),5275,364,79,33,3.213,1081.963,1081.963,0.0,0.0,0.0,0.0,0.0,reference
+programme and file held out,area,"forest: N,P,K,manure",5275,364,79,33,3.213,1068.639,1081.963,13.324,-16.539,45.879,-41.556,98.057,inconclusive
+programme and file held out,area,forest: + location,5275,364,79,33,3.213,1132.988,1081.963,-51.024,-146.709,38.985,-128.861,110.9,inconclusive
+probable copies put back,area,N curve (simple rule),5459,370,80,33,3.212,1073.24,1073.24,0.0,0.0,0.0,0.0,0.0,reference
+probable copies put back,area,"forest: N,P,K,manure",5459,370,80,33,3.212,1039.086,1073.24,34.154,4.489,69.028,-15.646,172.172,inconclusive
+probable copies put back,area,forest: + location,5459,370,80,33,3.212,1096.227,1073.24,-22.987,-123.428,80.411,-124.121,222.277,inconclusive
+no suspected copies,country,N curve (simple rule),5034,359,77,33,3.185,1071.968,1071.968,0.0,0.0,0.0,0.0,0.0,reference
+no suspected copies,country,"forest: N,P,K,manure",5034,359,77,33,3.185,1106.138,1071.968,-34.17,-73.601,-1.94,-114.208,47.227,inconclusive
+no suspected copies,country,forest: + location,5034,359,77,33,3.185,1127.963,1071.968,-55.994,-121.553,13.123,-95.834,115.279,inconclusive
+moisture as reported,country,N curve (simple rule),5275,364,79,33,3.213,1002.92,1002.92,0.0,0.0,0.0,0.0,0.0,reference
+moisture as reported,country,"forest: N,P,K,manure",5275,364,79,33,3.213,1026.801,1002.92,-23.882,-71.369,16.168,-113.985,57.827,inconclusive
+moisture as reported,country,forest: + location,5275,364,79,33,3.213,1041.172,1002.92,-38.252,-83.14,16.636,-72.151,119.28,inconclusive
+unstated moisture taken as dry,country,N curve (simple rule),5275,364,79,33,3.213,1144.832,1144.832,0.0,0.0,0.0,0.0,0.0,reference
+unstated moisture taken as dry,country,"forest: N,P,K,manure",5275,364,79,33,3.213,1170.949,1144.832,-26.116,-79.172,18.944,-128.086,67.05,inconclusive
+unstated moisture taken as dry,country,forest: + location,5275,364,79,33,3.213,1184.993,1144.832,-40.16,-93.658,25.419,-81.575,134.22,inconclusive
+potassium known,country,N curve (simple rule),3381,307,57,24,2.831,1048.558,1048.558,0.0,0.0,0.0,0.0,0.0,reference
+potassium known,country,"forest: N,P,K,manure",3381,307,57,24,2.831,1103.652,1048.558,-55.095,-97.664,-23.473,-156.284,3.687,inconclusive
+potassium known,country,forest: + location,3381,307,57,24,2.831,1084.074,1048.558,-35.516,-116.636,55.565,-81.824,34.316,inconclusive
+without FAO,country,N curve (simple rule),2979,240,54,32,2.233,1242.104,1242.104,0.0,0.0,0.0,0.0,0.0,reference
+without FAO,country,"forest: N,P,K,manure",2979,240,54,32,2.233,1249.464,1242.104,-7.361,-77.142,50.081,-240.809,48.277,inconclusive
+without FAO,country,forest: + location,2979,240,54,32,2.233,1305.231,1242.104,-63.127,-155.601,55.375,-192.342,81.194,inconclusive
+without calculated replicates,country,N curve (simple rule),4883,358,75,33,3.127,1070.326,1070.326,0.0,0.0,0.0,0.0,0.0,reference
+without calculated replicates,country,"forest: N,P,K,manure",4883,358,75,33,3.127,1114.198,1070.326,-43.872,-84.36,-11.574,-130.936,47.376,inconclusive
+without calculated replicates,country,forest: + location,4883,358,75,33,3.127,1133.241,1070.326,-62.915,-126.768,4.921,-110.472,137.901,inconclusive
+programme and file held out,country,N curve (simple rule),5275,364,79,33,3.213,1068.4,1068.4,0.0,0.0,0.0,0.0,0.0,reference
+programme and file held out,country,"forest: N,P,K,manure",5275,364,79,33,3.213,1108.1,1068.4,-39.7,-83.705,-4.212,-127.638,46.491,inconclusive
+programme and file held out,country,forest: + location,5275,364,79,33,3.213,1118.465,1068.4,-50.064,-105.191,13.34,-93.644,117.797,inconclusive
+probable copies put back,country,N curve (simple rule),5459,370,80,33,3.212,1063.67,1063.67,0.0,0.0,0.0,0.0,0.0,reference
+probable copies put back,country,"forest: N,P,K,manure",5459,370,80,33,3.212,1098.326,1063.67,-34.657,-74.281,-2.03,-114.26,53.785,inconclusive
+probable copies put back,country,forest: + location,5459,370,80,33,3.212,1122.017,1063.67,-58.347,-125.656,16.908,-107.197,130.981,inconclusive
+no suspected copies,programme,N curve (simple rule),5034,359,77,33,3.185,1116.264,1116.264,0.0,0.0,0.0,0.0,0.0,reference
+no suspected copies,programme,"forest: N,P,K,manure",5034,359,77,33,3.185,1137.193,1116.264,-20.929,-55.933,8.192,-111.103,21.815,inconclusive
+no suspected copies,programme,forest: + location,5034,359,77,33,3.185,1254.053,1116.264,-137.79,-244.881,-31.445,-222.046,11.938,inconclusive
+moisture as reported,programme,N curve (simple rule),5275,364,79,33,3.213,1054.721,1054.721,0.0,0.0,0.0,0.0,0.0,reference
+moisture as reported,programme,"forest: N,P,K,manure",5275,364,79,33,3.213,1073.63,1054.721,-18.909,-64.387,19.342,-112.149,48.774,inconclusive
+moisture as reported,programme,forest: + location,5275,364,79,33,3.213,1177.063,1054.721,-122.342,-215.022,-19.548,-207.535,34.986,inconclusive
+unstated moisture taken as dry,programme,N curve (simple rule),5275,364,79,33,3.213,1203.062,1203.062,0.0,0.0,0.0,0.0,0.0,reference
+unstated moisture taken as dry,programme,"forest: N,P,K,manure",5275,364,79,33,3.213,1221.939,1203.062,-18.878,-70.882,24.811,-125.647,58.825,inconclusive
+unstated moisture taken as dry,programme,forest: + location,5275,364,79,33,3.213,1343.848,1203.062,-140.786,-257.681,-15.405,-233.415,44.272,inconclusive
+potassium known,programme,N curve (simple rule),3381,307,57,24,2.831,1080.958,1080.958,0.0,0.0,0.0,0.0,0.0,reference
+potassium known,programme,"forest: N,P,K,manure",3381,307,57,24,2.831,1148.113,1080.958,-67.155,-113.255,-33.741,-172.77,-6.511,worse
+potassium known,programme,forest: + location,3381,307,57,24,2.831,1103.247,1080.958,-22.289,-73.646,47.272,-64.146,11.399,inconclusive
+without FAO,programme,N curve (simple rule),2979,240,54,32,2.233,1357.393,1357.393,0.0,0.0,0.0,0.0,0.0,reference
+without FAO,programme,"forest: N,P,K,manure",2979,240,54,32,2.233,1252.517,1357.393,104.875,-59.546,246.911,-250.398,188.443,inconclusive
+without FAO,programme,forest: + location,2979,240,54,32,2.233,1336.571,1357.393,20.822,-109.126,150.223,-444.742,110.727,inconclusive
+without calculated replicates,programme,N curve (simple rule),4883,358,75,33,3.127,1113.764,1113.764,0.0,0.0,0.0,0.0,0.0,reference
+without calculated replicates,programme,"forest: N,P,K,manure",4883,358,75,33,3.127,1143.323,1113.764,-29.559,-72.24,4.892,-110.324,43.816,inconclusive
+without calculated replicates,programme,forest: + location,4883,358,75,33,3.127,1254.074,1113.764,-140.31,-253.976,-25.34,-225.234,49.958,inconclusive
+programme and file held out,programme,N curve (simple rule),5275,364,79,33,3.213,1113.276,1113.276,0.0,0.0,0.0,0.0,0.0,reference
+programme and file held out,programme,"forest: N,P,K,manure",5275,364,79,33,3.213,1130.444,1113.276,-17.168,-69.828,30.733,-102.102,51.712,inconclusive
+programme and file held out,programme,forest: + location,5275,364,79,33,3.213,1176.094,1113.276,-62.818,-130.821,12.776,-118.595,97.086,inconclusive
+probable copies put back,programme,N curve (simple rule),5459,370,80,33,3.212,1108.431,1108.431,0.0,0.0,0.0,0.0,0.0,reference
+probable copies put back,programme,"forest: N,P,K,manure",5459,370,80,33,3.212,1135.349,1108.431,-26.917,-66.078,5.28,-105.483,28.139,inconclusive
+probable copies put back,programme,forest: + location,5459,370,80,33,3.212,1250.945,1108.431,-142.514,-253.432,-26.429,-220.576,26.929,inconclusive
+no suspected copies,shuffled,N curve (simple rule),5034,359,77,33,3.185,1073.069,1073.069,0.0,0.0,0.0,0.0,0.0,reference
+no suspected copies,shuffled,"forest: N,P,K,manure",5034,359,77,33,3.185,998.963,1073.069,74.107,38.556,119.442,29.557,297.66,better
+no suspected copies,shuffled,forest: + location,5034,359,77,33,3.185,919.888,1073.069,153.182,91.509,231.932,103.728,463.896,better
+moisture as reported,shuffled,N curve (simple rule),5275,364,79,33,3.213,1003.481,1003.481,0.0,0.0,0.0,0.0,0.0,reference
+moisture as reported,shuffled,"forest: N,P,K,manure",5275,364,79,33,3.213,927.778,1003.481,75.703,38.663,120.43,31.062,291.143,better
+moisture as reported,shuffled,forest: + location,5275,364,79,33,3.213,849.309,1003.481,154.171,86.323,233.409,105.654,455.473,better
+unstated moisture taken as dry,shuffled,N curve (simple rule),5275,364,79,33,3.213,1145.51,1145.51,0.0,0.0,0.0,0.0,0.0,reference
+unstated moisture taken as dry,shuffled,"forest: N,P,K,manure",5275,364,79,33,3.213,1059.319,1145.51,86.191,43.808,136.873,34.493,331.46,better
+unstated moisture taken as dry,shuffled,forest: + location,5275,364,79,33,3.213,969.045,1145.51,176.465,98.871,267.068,120.671,521.966,better
+potassium known,shuffled,N curve (simple rule),3381,307,57,24,2.831,1047.042,1047.042,0.0,0.0,0.0,0.0,0.0,reference
+potassium known,shuffled,"forest: N,P,K,manure",3381,307,57,24,2.831,1008.865,1047.042,38.177,12.125,76.033,-0.141,150.852,inconclusive
+potassium known,shuffled,forest: + location,3381,307,57,24,2.831,944.058,1047.042,102.984,36.895,181.449,70.878,308.004,better
+without FAO,shuffled,N curve (simple rule),2979,240,54,32,2.233,1237.137,1237.137,0.0,0.0,0.0,0.0,0.0,reference
+without FAO,shuffled,"forest: N,P,K,manure",2979,240,54,32,2.233,1149.465,1237.137,87.672,33.25,168.734,8.325,370.087,better
+without FAO,shuffled,forest: + location,2979,240,54,32,2.233,1054.831,1237.137,182.305,70.126,331.089,109.877,564.42,better
+without calculated replicates,shuffled,N curve (simple rule),4883,358,75,33,3.127,1071.578,1071.578,0.0,0.0,0.0,0.0,0.0,reference
+without calculated replicates,shuffled,"forest: N,P,K,manure",4883,358,75,33,3.127,1000.707,1071.578,70.871,36.827,114.4,26.302,313.654,better
+without calculated replicates,shuffled,forest: + location,4883,358,75,33,3.127,919.255,1071.578,152.323,85.972,231.325,103.134,475.309,better
+programme and file held out,shuffled,N curve (simple rule),5275,364,79,33,3.213,1070.4,1070.4,0.0,0.0,0.0,0.0,0.0,reference
+programme and file held out,shuffled,"forest: N,P,K,manure",5275,364,79,33,3.213,996.935,1070.4,73.465,39.188,116.425,30.496,284.108,better
+programme and file held out,shuffled,forest: + location,5275,364,79,33,3.213,913.731,1070.4,156.67,89.089,237.284,106.139,459.181,better
+probable copies put back,shuffled,N curve (simple rule),5459,370,80,33,3.212,1065.994,1065.994,0.0,0.0,0.0,0.0,0.0,reference
+probable copies put back,shuffled,"forest: N,P,K,manure",5459,370,80,33,3.212,989.52,1065.994,76.473,41.941,121.431,30.534,300.154,better
+probable copies put back,shuffled,forest: + location,5459,370,80,33,3.212,903.141,1065.994,162.853,98.659,237.011,110.327,477.216,better
+"eligible, scored on verified",shuffled,mean gain,1888,181,23,6,1.313,1279.159,1310.827,31.669,-27.685,86.614,-15.772,184.381,inconclusive
+"eligible, scored on verified",shuffled,N curve (simple rule),1888,181,23,6,1.313,1310.827,1310.827,0.0,0.0,0.0,0.0,0.0,reference
+"eligible, scored on verified",shuffled,"ridge: N,P,K,manure",1888,181,23,6,1.313,1288.072,1310.827,22.755,-5.929,48.374,-68.102,68.812,inconclusive
+"eligible, scored on verified",shuffled,"forest: N,P,K,manure",1888,181,23,6,1.313,1273.189,1310.827,37.638,9.061,67.459,1.762,262.198,better
+"eligible, scored on verified",shuffled,forest: + coordinates only,1888,181,23,6,1.313,1252.167,1310.827,58.66,-33.087,183.557,38.236,391.038,inconclusive
+"eligible, scored on verified",shuffled,nearest places,1888,181,23,6,1.313,1252.653,1310.827,58.175,-24.086,173.728,25.176,180.446,inconclusive
+"eligible, scored on verified",shuffled,forest: + location,1888,181,23,6,1.313,1208.595,1310.827,102.233,-3.945,224.843,84.492,405.334,inconclusive
+"eligible, scored on verified",shuffled,boosting: + location,1888,181,23,6,1.313,1196.632,1310.827,114.195,25.369,217.82,100.538,359.532,better
+"eligible, scored on verified",shuffled,forest: + location + soil,1888,181,23,6,1.313,1210.129,1310.827,100.699,4.638,226.081,82.77,402.964,better
+"eligible, scored on verified",shuffled,ridge: + location + soil,1888,181,23,6,1.313,1276.059,1310.827,34.769,-42.559,98.401,-240.667,77.07,inconclusive
+"eligible, scored on verified",area,mean gain,1888,181,23,6,1.313,1294.299,1333.912,39.613,-28.385,102.457,-16.628,182.543,inconclusive
+"eligible, scored on verified",area,N curve (simple rule),1888,181,23,6,1.313,1333.912,1333.912,0.0,0.0,0.0,0.0,0.0,reference
+"eligible, scored on verified",area,"ridge: N,P,K,manure",1888,181,23,6,1.313,1338.758,1333.912,-4.846,-30.338,15.789,-81.913,32.403,inconclusive
+"eligible, scored on verified",area,"forest: N,P,K,manure",1888,181,23,6,1.313,1344.324,1333.912,-10.412,-38.087,13.673,-166.513,-5.358,inconclusive
+"eligible, scored on verified",area,forest: + coordinates only,1888,181,23,6,1.313,1420.024,1333.912,-86.112,-277.559,116.998,-106.75,90.625,inconclusive
+"eligible, scored on verified",area,nearest places,1888,181,23,6,1.313,1545.484,1333.912,-211.572,-485.491,88.339,-246.644,65.028,inconclusive
+"eligible, scored on verified",area,forest: + location,1888,181,23,6,1.313,1467.009,1333.912,-133.097,-300.376,36.472,-158.725,110.312,inconclusive
+"eligible, scored on verified",area,boosting: + location,1888,181,23,6,1.313,1526.922,1333.912,-193.01,-341.458,-38.624,-222.016,49.591,inconclusive
+"eligible, scored on verified",area,forest: + location + soil,1888,181,23,6,1.313,1491.329,1333.912,-157.417,-285.508,6.918,-183.976,61.635,inconclusive
+"eligible, scored on verified",area,ridge: + location + soil,1888,181,23,6,1.313,1518.51,1333.912,-184.598,-333.308,-85.93,-596.306,-37.342,worse
+"eligible, scored on verified",country,mean gain,1888,181,23,6,1.313,1275.23,1309.733,34.503,-39.261,100.935,-15.389,200.03,inconclusive
+"eligible, scored on verified",country,N curve (simple rule),1888,181,23,6,1.313,1309.733,1309.733,0.0,0.0,0.0,0.0,0.0,reference
+"eligible, scored on verified",country,"ridge: N,P,K,manure",1888,181,23,6,1.313,1292.263,1309.733,17.47,-15.868,43.968,-106.8,51.051,inconclusive
+"eligible, scored on verified",country,"forest: N,P,K,manure",1888,181,23,6,1.313,1297.104,1309.733,12.629,-20.845,40.063,-116.687,34.427,inconclusive
+"eligible, scored on verified",country,forest: + coordinates only,1888,181,23,6,1.313,1340.959,1309.733,-31.226,-143.843,101.226,-50.301,95.849,inconclusive
+"eligible, scored on verified",country,nearest places,1888,181,23,6,1.313,1467.587,1309.733,-157.854,-369.605,54.932,-185.526,58.074,inconclusive
+"eligible, scored on verified",country,forest: + location,1888,181,23,6,1.313,1371.035,1309.733,-61.303,-147.577,48.579,-89.01,112.261,inconclusive
+"eligible, scored on verified",country,boosting: + location,1888,181,23,6,1.313,1426.82,1309.733,-117.087,-276.35,8.875,-232.122,21.287,inconclusive
+"eligible, scored on verified",country,forest: + location + soil,1888,181,23,6,1.313,1392.113,1309.733,-82.38,-172.518,-10.297,-174.151,48.0,inconclusive
+"eligible, scored on verified",country,ridge: + location + soil,1888,181,23,6,1.313,1466.158,1309.733,-156.425,-312.96,-24.094,-666.37,-57.42,worse
+"eligible, scored on verified",programme,mean gain,1888,181,23,6,1.313,1273.186,1332.879,59.693,-59.44,169.455,-10.611,196.247,inconclusive
+"eligible, scored on verified",programme,N curve (simple rule),1888,181,23,6,1.313,1332.879,1332.879,0.0,0.0,0.0,0.0,0.0,reference
+"eligible, scored on verified",programme,"ridge: N,P,K,manure",1888,181,23,6,1.313,1290.638,1332.879,42.241,-10.601,91.209,-69.141,71.913,inconclusive
+"eligible, scored on verified",programme,"forest: N,P,K,manure",1888,181,23,6,1.313,1331.488,1332.879,1.39,-17.955,16.23,-98.868,38.946,inconclusive
+"eligible, scored on verified",programme,forest: + coordinates only,1888,181,23,6,1.313,1404.687,1332.879,-71.808,-225.464,112.56,-96.649,77.771,inconclusive
+"eligible, scored on verified",programme,nearest places,1888,181,23,6,1.313,1495.773,1332.879,-162.895,-415.444,104.703,-191.938,58.283,inconclusive
+"eligible, scored on verified",programme,forest: + location,1888,181,23,6,1.313,1420.535,1332.879,-87.656,-249.911,103.35,-114.559,77.04,inconclusive
+"eligible, scored on verified",programme,boosting: + location,1888,181,23,6,1.313,1643.07,1332.879,-310.191,-542.681,-45.078,-360.663,58.562,inconclusive
+"eligible, scored on verified",programme,forest: + location + soil,1888,181,23,6,1.313,1527.614,1332.879,-194.736,-394.976,31.367,-241.832,38.015,inconclusive
+"eligible, scored on verified",programme,ridge: + location + soil,1888,181,23,6,1.313,1956.213,1332.879,-623.334,-1474.936,-271.766,-4802.248,-133.034,worse

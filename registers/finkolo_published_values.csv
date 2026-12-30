@@ -1,0 +1,11 @@
+prices,nutrient,nutrient_price,maize_price,value_cost_ratio,published_pct,recalculated_pct,matched_pct,fields
+general,K,0.92,0.39,1,33,33,,21
+general,K,0.92,0.39,2,14,14,,21
+general,P,2.47,0.39,1,43,43,,21
+general,P,2.47,0.39,2,24,24,,21
+general,N,0.81,0.39,1,76,76,81,21
+general,N,0.81,0.39,2,33,33,43,21
+Mali,P,2.03,0.46,1,76,76,,21
+Mali,P,2.03,0.46,2,38,38,,21
+Mali,N,1.13,0.46,1,71,71,76,21
+Mali,N,1.13,0.46,2,14,14,33,21

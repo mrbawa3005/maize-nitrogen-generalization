@@ -1,0 +1,139 @@
+\documentclass[10pt]{article}
+\input{preamble.tex}
+\hypersetup{pdftitle={Supplementary material: Assessing the transferability of maize yield response models to nitrogen fertilisation across African field trials},pdfauthor={Suhuyine Bawa},pdfsubject={Version 2.1.0, not peer reviewed}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0.4pt}
+\fancyhead[L]{\small\itshape S. Bawa}\fancyhead[R]{\small\itshape Supplementary material}
+\fancyfoot[R]{\footnotesize S\thepage}
+\fancypagestyle{first}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[R]{\footnotesize S\thepage}}
+\renewcommand{\thesection}{S\arabic{section}}\renewcommand{\thetable}{S\arabic{table}}
+\setlength{\parskip}{0pt}
+\begin{document}\thispagestyle{first}
+\begin{center}
+{\large Supplementary material\par}\vspace{6pt}
+{\fontsize{15}{19}\selectfont\bfseries Assessing the transferability of maize yield response models\\ to nitrogen fertilisation across African field trials\par}
+\vspace{8pt}{Suhuyine Bawa\par}
+\end{center}
+\vspace{2pt}\noindent\rule{\textwidth}{0.4pt}\par\vspace{4pt}
+
+\section{Data and construction of the contrasts}
+
+\subsection{Source datasets and trial programmes}
+
+Table~\ref{tab:sources} lists the source datasets and Table~\ref{tab:programmes} the trial programmes. A dataset is the unit of publication, whereas a programme is the unit of research. Trials of the AfSIS programme, for instance, are distributed over several datasets.
+
+{\footnotesize\setlength{\tabcolsep}{4pt}\input{tables/sources.tex}}
+
+{\footnotesize\setlength{\tabcolsep}{4pt}\input{tables/programmes.tex}}
+
+\subsection{Matching variables}
+
+Plots with and without N were compared within a dataset, trial, location, coordinates, planting date, season and country. They also had to agree on all specified matching variables, in the following groups:
+\begin{itemize}
+\item rates of P, K, S, Zn, B, Ca, Mg, Fe, Mn, Cu, Cl and Mo; lime and gypsum;
+\item organic matter (use, type, amount and nutrient content), soil amendments and biochar;
+\item variety, seed rate, seed density, seed treatment, planting method, depth, density and spacing;
+\item intercrops, cover crops, previous crop, rotation and residue management;
+\item tillage, mulch, irrigation, inoculation, weeding and use of pesticides;
+\item years under conservation agriculture, and the plant part harvested.
+\end{itemize}
+The part of the treatment label that does not concern N was added to this key, since some datasets record manure, rainfall or mulch treatments only there. Fields sharing one trial name were separated by their soil analyses in two datasets. Seed rate, seed density and block are not recorded for any plot used. Two unrecorded values were treated as the same category, so an unrecorded difference may remain within a contrast.
+
+Plant density in two AfSIS datasets is a count at harvest. It was removed from the key because it is measured after treatment.
+
+\subsection{Exclusion rules}
+
+The rules and their effect are given in Table~\ref{tab:rules}. Rules C1 to C8 concern duplicates. Rules C1, C5 and C6 are supported by the sources. Rules C2 to C4, C7 and C8 rest on matching records, and the trials they exclude are therefore probable duplicates. The effect of C7 and C8, which account for most of these exclusions, was examined by returning the contrasts to the data (Table~\ref{tab:sensitivity}, probable duplicates retained).
+
+{\footnotesize\setlength{\tabcolsep}{4pt}\input{tables/rules.tex}}
+
+\section{Protocol and amendments}
+
+The protocol, data and code were recorded with checksums before the first scoring. Amendments 1 and 2 were technical, preceded any score and left the data rules unchanged. Amendments 3 to 6 followed the inspection of scores. Table~\ref{tab:history} gives the main result at each stage.
+
+\begin{description}[style=unboxed,leftmargin=0pt,itemsep=3pt]
+\item[Amendment 3, repeated trials.] Some trials occur under different names, years or places. Trials sharing at least 85\% of the records of the smaller one are treated as duplicates (\val{pairs_copy} pairs) and those sharing 50 to 85\% as suspected duplicates (\val{pairs_suspected} pairs). No such pair appears when yields are permuted within dataset and N rate.
+\item[Amendment 4, Rwandan trials.] Contrasts from Rwandan OFRA trials were moved to the conditional class because of constant offsets between sets of plots (Section~\ref{sec:offsets}).
+\item[Amendment 5, conformity with the protocol.] The implementation was aligned with the protocol in two respects: the duplicate to exclude is selected by the number of plots, and both trials of a suspected pair are left out when suspected duplicates are excluded.
+\item[Amendment 6, management of duplicates.] The 32 contrasts that had been excluded because of equal yields, although their recorded management differed, were restored and flagged as suspected duplicates. The matching key was extended to the complete list above, which changed no contrast. Seventeen contrasts of one AfSIS dataset, recorded as receiving organic matter of type ``none'', were recoded as not manured.
+\end{description}
+
+\begin{table}[!ht]
+\caption{Reduction in mean absolute error (\kgha) of the primary random forest relative to the N curve at each stage of the analysis, all eligible contrasts. $^{+}$~Better according to both intervals; other results are inconclusive.}
+\label{tab:history}
+\small\input{tables/history.tex}
+\end{table}
+
+No amendment changed the outcome of a comparison for the primary model in the main analysis. Amendment 6 changed its reductions by at most \val{last_shift}~\kgha. The scores of each stage are archived with the project (folder \nolinkurl{results}, files \nolinkurl{metrics_before_amendment_3.csv} to \nolinkurl{metrics_before_amendment_6.csv}).
+
+\section{Model settings}
+
+\begin{table}[!ht]
+\caption{Settings of the models. They are those of version 2.0.0 and were not adjusted to the corrected data.}
+\label{tab:settings}
+\small
+\begin{tabularx}{\textwidth}{@{}P{45mm}L@{}}\toprule
+Model & Settings \\ \midrule
+Mean gain & Weighted mean of the training contrasts \\
+Quadratic N curve (reference) & Weighted least squares through the origin, terms $N$ and $N^2$ \\
+N curve and neighbours & N curve plus the mean residual of the 10 nearest training locations, weighted by $1/(d+50)$ with distance $d$ in km \\
+Ridge regression & Standardised predictors and $N^2$; penalty chosen within the training set from 12 values between 0.1 and 10,000 \\
+Random forest & 200 trees; at least 10 contrasts per terminal node; half of the predictors tried at each split; fixed seed \\
+Gradient boosting & 150 iterations; learning rate 0.05; at most 12 leaves per tree; at least 30 contrasts per leaf; L2 penalty 5; fixed seed \\
+\bottomrule\end{tabularx}
+\end{table}
+
+Version 2.0.0 contained three further models that are not used here. Two included the yield without N as a predictor, which is part of the gain to be predicted. The third was a tuned combination of models that served the economic analysis.
+
+Missing predictor values were replaced by the training median, with an indicator variable, for ridge regression and the random forests. Gradient boosting accepts missing values. When a predictor had no value in a training set, which occurred for elevation when the OFRA programme was withheld in two analyses, it was omitted from the boosting model of that fold.
+
+\section{Complete results}
+
+Table~\ref{tab:models_high} gives the results of all models on the higher-confidence contrasts. The evaluation by trial programme rests on \val{high_programmes_word} programmes and is exploratory. Table~\ref{tab:sensitivity} lists every analysis of the primary model.
+
+\begin{table}[!ht]
+\caption{Reduction in mean absolute error relative to the N curve (\kgha) for all models trained and evaluated on higher-confidence contrasts. $^{+}$~Better and $^{-}$~worse than the curve according to both 95\% intervals.}
+\label{tab:models_high}
+\small\input{tables/models_high.tex}
+\end{table}
+
+{\footnotesize\setlength{\tabcolsep}{4pt}\input{tables/sensitivity.tex}}
+
+Among all models and analyses on withheld areas, countries or programmes, \val{worse_new} comparisons were worse than the curve and none was better. Of the former, \val{worse_ridge_soil} concern ridge regression with soil variables.
+
+For withheld programmes the reduction was \val{before_1990}~\kgha{} for contrasts planted before 1990 and \val{since_1990}~\kgha{} for later ones. The deterioration is therefore not confined to older trials. This division was carried over from version 2.0.0, and only intervals over map squares were computed for it.
+
+\section{Constant offsets in Rwandan trials}
+\label{sec:offsets}
+
+In \val{offset_trials} of the \val{rwanda_trials} Rwandan trials of the OFRA programme, two sets of plots differ by one constant amount across at least half of the treatments. The sets are replicates in some trials and maize varieties in others. No trial in another dataset shows this pattern, which would not be expected from independent field measurements. The same values are present in the source workbook, and the origin of the offsets is unknown.
+
+An offset $c$ common to all plots of a set does not affect the gain, because $(y_{N}+c)-(y_{0}+c)=y_{N}-y_{0}$. It does remove the independent information expected from replication. Of \val{offset_reps} contrasts with several replicates in these trials, \val{offset_reps_same} have the same gain in every replicate. Of \val{offset_vars} contrasts that can be paired between varieties, \val{offset_vars_same} have the same gain in both.
+
+The trials with offsets provide \val{offset_n} contrasts. The remaining \val{offset_none_n} Rwandan contrasts, from trials without offsets, were also classed as conditional, as a precaution. All \val{rwanda_n} contrasts were retained in the main analysis and excluded in one exploratory analysis (Table~\ref{tab:sensitivity}, Rwandan trials excluded).
+
+\section{Duplication and crop identity}
+
+\subsection{Suspected duplicates}
+
+Both trials were retained in the main analysis for \val{pairs_kept} suspected pairs. One pair spans two countries and \val{pairs_square} span two map squares, which introduces a potential dependence between training and evaluation data. When all contrasts from suspected pairs were excluded, the reductions in MAE were \val{nosuspect_area}~\kgha{} for spatial blocks, \val{nosuspect_country}~\kgha{} for countries and \val{nosuspect_programme}~\kgha{} for programmes. The outcomes were those of the main analysis.
+
+\subsection{Crop identity at Finkolo, Mali}
+
+The \val{crop_rows} contrasts from Finkolo were obtained in AfSIS diagnostic trials and are classified as maize in Carob. One publication of the programme reports sorghum as the test crop in Mali, at the sites of Koloko and Kontela \citep{kihara2016}. Finkolo is not among its sites. A second publication describes Finkolo as a maize site and includes it in an analysis of the maize response to N, P and K \citep{kihara2016maize}. That analysis reports, for each site, the percentage of fields in which the value of the yield gain reached one or two times the cost of the nutrient. Applied to the archived plots of the \val{crop_rows} fields, the same calculation reproduces \val{crop_match} percentages published for Finkolo (\nolinkurl{registers/finkolo_published_values.csv}). This agreement supports the maize classification of the site. It does not prove that every archived record is identical to the record used by the original investigators, because different records can give the same percentages.
+
+The percentages for N are higher when they are calculated from the matched contrasts: \val{crop_general_1_matched} and \val{crop_general_2_matched}\% instead of \val{crop_general_1} and \val{crop_general_2}\% at general prices, and \val{crop_mali_1_matched} and \val{crop_mali_2_matched}\% instead of \val{crop_mali_1} and \val{crop_mali_2}\% at prices in Mali. Each field has two plots with N, P and K, in separate replicates, and a single plot with P and K only. The published values are obtained when the two NPK plots are averaged. A matched contrast uses only the NPK plot that belongs to the same replicate as the plot without N. Both calculations use dry yields as reported.
+
+Excluding the Finkolo contrasts from evaluation, while retaining them in model training, changed the reductions in MAE by at most \val{crop_shift}~\kgha{} and did not alter any outcome.
+
+\section{Relation to version 2.0.0}
+
+This material accompanies version 2.1.0 of the manuscript. Table~\ref{tab:fate} accounts for the \val{v1_n} contrasts of version 2.0.0. The corrected data also contain contrasts that the earlier matching had missed or had averaged over different backgrounds. Each contrast is listed in \nolinkurl{registers/fate_of_version_1_comparisons.csv}.
+
+\begin{table}[!ht]
+\caption{Outcome for the contrasts of version 2.0.0. The weight is the share of the location weight in that version.}
+\label{tab:fate}
+\small\input{tables/fate.tex}
+\end{table}
+
+{\footnotesize\bibliographystyle{elsarticle-harv}\bibliography{references}}
+\end{document}
